@@ -1,0 +1,364 @@
+{
+ "cross_sections": [
+  {
+   "layer": "F.Cu",
+   "w_um": 50,
+   "z0": 68.8,
+   "eeff": 2.99,
+   "tpd_ps_mm": 5.76
+  },
+  {
+   "layer": "In1.Cu",
+   "w_um": 50,
+   "z0": 46.5,
+   "eeff": 3.42,
+   "tpd_ps_mm": 6.17
+  },
+  {
+   "layer": "In2.Cu",
+   "w_um": 50,
+   "z0": 46.9,
+   "eeff": 3.38,
+   "tpd_ps_mm": 6.13
+  },
+  {
+   "layer": "In3.Cu",
+   "w_um": 50,
+   "z0": 44.5,
+   "eeff": 3.36,
+   "tpd_ps_mm": 6.11
+  },
+  {
+   "layer": "In4.Cu",
+   "w_um": 50,
+   "z0": 45.0,
+   "eeff": 3.38,
+   "tpd_ps_mm": 6.13
+  },
+  {
+   "layer": "B.Cu",
+   "w_um": 50,
+   "z0": 59.9,
+   "eeff": 2.78,
+   "tpd_ps_mm": 5.56
+  }
+ ],
+ "rf_w50_um": 104,
+ "kb": {
+  "inner": 0.06065325377723304,
+  "outer": 0.13264752971279353,
+  "kf_outer": -0.007373208315788055
+ },
+ "lcrit_mm": 135.06212857914642,
+ "longest": [
+  [
+   "I2C_SDA",
+   33.93751457546563
+  ],
+  [
+   "MOTOR_EN",
+   33.22571276177788
+  ],
+  [
+   "I2C_SCL",
+   32.798071801799935
+  ],
+  [
+   "MOTOR_3V0",
+   30.05798559673155
+  ],
+  [
+   "ELEC_OUT",
+   28.522066468990307
+  ],
+  [
+   "ELEC_REF",
+   28.428937526835842
+  ],
+  [
+   "AFE_SYNC",
+   28.24090332759158
+  ],
+  [
+   "AFE_CS",
+   27.79543743971992
+  ]
+ ],
+ "over_lcrit": [],
+ "crosstalk": [
+  {
+   "victim": "PD3_K",
+   "aggressor": "COIL_A",
+   "layer": "In3.Cu",
+   "coupled_mm": 1.36,
+   "gap_um": 134,
+   "mV": 0.09,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "photodiode"
+  },
+  {
+   "victim": "ELEC_OUT",
+   "aggressor": "MOTOR_EN",
+   "layer": "In3.Cu",
+   "coupled_mm": 7.23,
+   "gap_um": 75,
+   "mV": 0.06,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "ECG electrode"
+  },
+  {
+   "victim": "ECG_INP",
+   "aggressor": "SPI_MOSI",
+   "layer": "F.Cu",
+   "coupled_mm": 0.07,
+   "gap_um": 125,
+   "mV": 0.04,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "ECG"
+  },
+  {
+   "victim": "SPI_SCK",
+   "aggressor": "SPI_MOSI",
+   "layer": "In2.Cu",
+   "coupled_mm": 6.25,
+   "gap_um": 125,
+   "mV": 0.73,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge (20 % of 1.8 V)"
+  },
+  {
+   "victim": "ECG_INP",
+   "aggressor": "SPI_SCK",
+   "layer": "F.Cu",
+   "coupled_mm": 0.27,
+   "gap_um": 350,
+   "mV": 0.01,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "ECG"
+  },
+  {
+   "victim": "BIOZ1",
+   "aggressor": "SPI_MISO",
+   "layer": "In1.Cu",
+   "coupled_mm": 0.3,
+   "gap_um": 276,
+   "mV": 0.01,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "bio-Z"
+  },
+  {
+   "victim": "SPI_SCK",
+   "aggressor": "FLASH_CS",
+   "layer": "F.Cu",
+   "coupled_mm": 0.56,
+   "gap_um": 180,
+   "mV": 0.16,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge (20 % of 1.8 V)"
+  },
+  {
+   "victim": "I2C_SCL",
+   "aggressor": "FLASH_CS",
+   "layer": "In3.Cu",
+   "coupled_mm": 1.31,
+   "gap_um": 76,
+   "mV": 0.09,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge"
+  },
+  {
+   "victim": "I2C_SCL",
+   "aggressor": "MOTOR_EN",
+   "layer": "In1.Cu",
+   "coupled_mm": 0.81,
+   "gap_um": 126,
+   "mV": 0.06,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge"
+  },
+  {
+   "victim": "SPI_SCK",
+   "aggressor": "SPI_MISO",
+   "layer": "F.Cu",
+   "coupled_mm": 0.22,
+   "gap_um": 198,
+   "mV": 0.04,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge (20 % of 1.8 V)"
+  },
+  {
+   "victim": "IMU_SCL",
+   "aggressor": "FLASH_CS",
+   "layer": "In3.Cu",
+   "coupled_mm": 1.15,
+   "gap_um": 250,
+   "mV": 0.03,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge"
+  },
+  {
+   "victim": "I2C_SCL",
+   "aggressor": "SPI_MISO",
+   "layer": "In3.Cu",
+   "coupled_mm": 0.95,
+   "gap_um": 275,
+   "mV": 0.02,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge"
+  },
+  {
+   "victim": "NTC_PMIC",
+   "aggressor": "I2C_SCL",
+   "layer": "In1.Cu",
+   "coupled_mm": 0.05,
+   "gap_um": 133,
+   "mV": 0.0,
+   "limit_mV": 20,
+   "ok": 1.0,
+   "why": "NTC"
+  },
+  {
+   "victim": "SPI_SCK",
+   "aggressor": "MOTOR_ON",
+   "layer": "In3.Cu",
+   "coupled_mm": 0.97,
+   "gap_um": 152,
+   "mV": 0.0,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge (20 % of 1.8 V)"
+  },
+  {
+   "victim": "IMU_SCL",
+   "aggressor": "SWDCLK",
+   "layer": "In1.Cu",
+   "coupled_mm": 0.18,
+   "gap_um": 328,
+   "mV": 0.0,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge"
+  },
+  {
+   "victim": "BIOZ1",
+   "aggressor": "AFE_SYNC",
+   "layer": "In1.Cu",
+   "coupled_mm": 0.3,
+   "gap_um": 425,
+   "mV": 0.0,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "bio-Z"
+  },
+  {
+   "victim": "I2C_SCL",
+   "aggressor": "AFE_SYNC",
+   "layer": "In3.Cu",
+   "coupled_mm": 1.37,
+   "gap_um": 327,
+   "mV": 0.0,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge"
+  },
+  {
+   "victim": "I2C_SCL",
+   "aggressor": "MOTOR_ON",
+   "layer": "In3.Cu",
+   "coupled_mm": 1.37,
+   "gap_um": 477,
+   "mV": 0.0,
+   "limit_mV": 360,
+   "ok": 1.0,
+   "why": "clock edge"
+  },
+  {
+   "victim": "PDREF",
+   "aggressor": "COIL_A",
+   "layer": "In3.Cu",
+   "coupled_mm": 1.11,
+   "gap_um": 310,
+   "mV": 0.0,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "photodiode"
+  },
+  {
+   "victim": "ELEC_OUT",
+   "aggressor": "AFE_CS",
+   "layer": "In3.Cu",
+   "coupled_mm": 1.01,
+   "gap_um": 125,
+   "mV": 0.0,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "ECG electrode"
+  },
+  {
+   "victim": "ELEC_OUT",
+   "aggressor": "I2C_SCL",
+   "layer": "In3.Cu",
+   "coupled_mm": 1.37,
+   "gap_um": 425,
+   "mV": 0.0,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "ECG electrode"
+  },
+  {
+   "victim": "BIOZ1",
+   "aggressor": "AFE_CS",
+   "layer": "In4.Cu",
+   "coupled_mm": 0.19,
+   "gap_um": 322,
+   "mV": 0.0,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "bio-Z"
+  },
+  {
+   "victim": "PD1_K",
+   "aggressor": "LEDA_R_K",
+   "layer": "In4.Cu",
+   "coupled_mm": 0.04,
+   "gap_um": 464,
+   "mV": 0.0,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "photodiode"
+  },
+  {
+   "victim": "PDREF",
+   "aggressor": "SPI_MISO",
+   "layer": "In4.Cu",
+   "coupled_mm": 0.78,
+   "gap_um": 374,
+   "mV": 0.0,
+   "limit_mV": 5,
+   "ok": 1.0,
+   "why": "photodiode"
+  }
+ ],
+ "rf": {
+  "len_mm": 3.764621093333568,
+  "return_loss_db": 27.786760460026727,
+  "z0": {
+   "F.Cu 0.08": 56.78696369908642,
+   "F.Cu 0.05": 68.7826236476219,
+   "F.Cu 0.104": 50.39533136275386
+  }
+ },
+ "ok": 1.0
+}

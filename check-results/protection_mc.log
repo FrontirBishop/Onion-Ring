@@ -1,0 +1,3 @@
+BQ29704 + 2x CSD17483F4 over-current trip, 200000 samples: min 173 mA, 0.1 % 187, median 276, max 447 mA
+worst legitimate load 163 mA (PMIC limiter 210 mA): margin 10 mA; LED pulse peak 198 mA vs short-circuit detector >= 606 mA -> PASS
+note: soft faults between 173 and 447 mA may not trip OCD; the PMIC limiter (210 mA) and UVP cover them (spice_faults F6b)

@@ -1,0 +1,14 @@
+Coin motor on VSYS (pass: 1 ms avg <= 100 mA, VSYS min > 2.9 V)
+cell OCV     drive  1ms avg mA  peak mA  VSYS min  speed  verdict
+    4.30    direct       195.4    197.7      3.90   137%  FAIL
+    4.30       pwm       118.7    147.3      4.01   107%  FAIL
+    4.30  pwm_soft        88.9    109.7      4.08   106%  PASS
+    4.30  firmware        89.5    110.4      4.08    65%  PASS
+    3.70    direct       168.6    170.5      3.36   117%  FAIL
+    3.70       pwm       123.0    143.1      3.41   101%  FAIL
+    3.70  pwm_soft        86.5    100.7      3.50   100%  PASS
+    3.70  firmware        87.0    101.3      3.50    62%  PASS
+    3.50    direct       159.6    161.5      3.18   111%  FAIL
+    3.50       pwm       125.9    142.0      3.22    99%  FAIL
+    3.50  pwm_soft        85.6     97.1      3.31    98%  PASS
+    3.50  firmware        86.3     98.0      3.30    60%  PASS

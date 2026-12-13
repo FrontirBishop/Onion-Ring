@@ -1,0 +1,34 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T11:36:57+0000",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/7e91e15b-347b-5fd3-9f70-65ccbdbeb213",
+            "violations": []
+        },
+        {
+            "path": "/power/",
+            "uuid_path": "/7e91e15b-347b-5fd3-9f70-65ccbdbeb213/12e56d12-f5e4-5d93-ae3c-9582086e8ff4",
+            "violations": []
+        },
+        {
+            "path": "/soc/",
+            "uuid_path": "/7e91e15b-347b-5fd3-9f70-65ccbdbeb213/ace89cd6-658b-55d0-ae3f-edf5d556bbba",
+            "violations": []
+        },
+        {
+            "path": "/sensors/",
+            "uuid_path": "/7e91e15b-347b-5fd3-9f70-65ccbdbeb213/bc149a76-3dbd-51b2-8b75-1d5739405e1d",
+            "violations": []
+        },
+        {
+            "path": "/io/",
+            "uuid_path": "/7e91e15b-347b-5fd3-9f70-65ccbdbeb213/f9cef92d-b249-59ab-9ee7-b5052d6eba65",
+            "violations": []
+        }
+    ],
+    "source": "onion_ring.kicad_sch"
+}

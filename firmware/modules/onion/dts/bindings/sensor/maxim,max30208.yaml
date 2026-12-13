@@ -1,0 +1,3 @@
+description: Analog Devices MAX30208 0.1 C digital temperature sensor (I2C)
+compatible: "maxim,max30208"
+include: [sensor-device.yaml, i2c-device.yaml]

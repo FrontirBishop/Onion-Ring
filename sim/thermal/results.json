@@ -1,0 +1,338 @@
+{
+ "size": 10,
+ "charging_cases": {
+  "nfc": {
+   "sources_mW": {
+    "ptx_mW": 40.8,
+    "coil_mW": 34.7,
+    "shell_mW": 0.0,
+    "cell_mW": 0.3,
+    "pmic_mW": 0.0
+   },
+   "total_mW": 75.8,
+   "amb25": {
+    "cell_max": 29.1,
+    "ptx": 30.1,
+    "board_max": 30.1,
+    "shell_max": 29.3,
+    "inner_max": 30.0
+   },
+   "amb35": {
+    "cell_max": 39.1,
+    "ptx": 40.1,
+    "board_max": 40.1,
+    "shell_max": 39.3,
+    "inner_max": 40.0
+   },
+   "ok": true
+  },
+  "dock": {
+   "sources_mW": {
+    "ptx_mW": 0.0,
+    "coil_mW": 0.0,
+    "shell_mW": 0.0,
+    "pmic_mW": 33.8,
+    "cell_mW": 0.7
+   },
+   "total_mW": 34.5,
+   "amb25": {
+    "cell_max": 26.8,
+    "ptx": 27.5,
+    "board_max": 27.8,
+    "shell_max": 27.3,
+    "inner_max": 27.7
+   },
+   "amb35": {
+    "cell_max": 36.8,
+    "ptx": 37.5,
+    "board_max": 37.8,
+    "shell_max": 37.3,
+    "inner_max": 37.7
+   },
+   "ok": true
+  },
+  "both": {
+   "sources_mW": {
+    "ptx_mW": 40.8,
+    "coil_mW": 34.7,
+    "shell_mW": 0.0,
+    "pmic_mW": 33.8,
+    "cell_mW": 2.0
+   },
+   "total_mW": 111.2,
+   "amb25": {
+    "cell_max": 31.0,
+    "ptx": 32.7,
+    "board_max": 32.7,
+    "shell_max": 31.6,
+    "inner_max": 32.5
+   },
+   "amb35": {
+    "cell_max": 41.0,
+    "ptx": 42.7,
+    "board_max": 42.7,
+    "shell_max": 41.6,
+    "inner_max": 42.5
+   },
+   "ok": true
+  }
+ },
+ "charging": {
+  "sources_mW": {
+   "ptx_mW": 40.8,
+   "coil_mW": 34.7,
+   "shell_mW": 0.0,
+   "cell_mW": 0.3,
+   "pmic_mW": 0.0
+  },
+  "total_mW": 75.8,
+  "amb25": {
+   "cell_max": 29.1,
+   "ptx": 30.1,
+   "board_max": 30.1,
+   "shell_max": 29.3,
+   "inner_max": 30.0
+  },
+  "amb35": {
+   "cell_max": 39.1,
+   "ptx": 40.1,
+   "board_max": 40.1,
+   "shell_max": 39.3,
+   "inner_max": 40.0
+  },
+  "ok": true
+ },
+ "alert": {
+  "wear_steady_inner": 34.17,
+  "shell_peak": 37.86,
+  "inner_peak": 35.42,
+  "ok": true
+ },
+ "ok": true,
+ "by_size": {
+  "10": {
+   "size": 10,
+   "charging_cases": {
+    "nfc": {
+     "sources_mW": {
+      "ptx_mW": 40.8,
+      "coil_mW": 34.7,
+      "shell_mW": 0.0,
+      "cell_mW": 0.3,
+      "pmic_mW": 0.0
+     },
+     "total_mW": 75.8,
+     "amb25": {
+      "cell_max": 29.1,
+      "ptx": 30.1,
+      "board_max": 30.1,
+      "shell_max": 29.3,
+      "inner_max": 30.0
+     },
+     "amb35": {
+      "cell_max": 39.1,
+      "ptx": 40.1,
+      "board_max": 40.1,
+      "shell_max": 39.3,
+      "inner_max": 40.0
+     },
+     "ok": true
+    },
+    "dock": {
+     "sources_mW": {
+      "ptx_mW": 0.0,
+      "coil_mW": 0.0,
+      "shell_mW": 0.0,
+      "pmic_mW": 33.8,
+      "cell_mW": 0.7
+     },
+     "total_mW": 34.5,
+     "amb25": {
+      "cell_max": 26.8,
+      "ptx": 27.5,
+      "board_max": 27.8,
+      "shell_max": 27.3,
+      "inner_max": 27.7
+     },
+     "amb35": {
+      "cell_max": 36.8,
+      "ptx": 37.5,
+      "board_max": 37.8,
+      "shell_max": 37.3,
+      "inner_max": 37.7
+     },
+     "ok": true
+    },
+    "both": {
+     "sources_mW": {
+      "ptx_mW": 40.8,
+      "coil_mW": 34.7,
+      "shell_mW": 0.0,
+      "pmic_mW": 33.8,
+      "cell_mW": 2.0
+     },
+     "total_mW": 111.2,
+     "amb25": {
+      "cell_max": 31.0,
+      "ptx": 32.7,
+      "board_max": 32.7,
+      "shell_max": 31.6,
+      "inner_max": 32.5
+     },
+     "amb35": {
+      "cell_max": 41.0,
+      "ptx": 42.7,
+      "board_max": 42.7,
+      "shell_max": 41.6,
+      "inner_max": 42.5
+     },
+     "ok": true
+    }
+   },
+   "charging": {
+    "sources_mW": {
+     "ptx_mW": 40.8,
+     "coil_mW": 34.7,
+     "shell_mW": 0.0,
+     "cell_mW": 0.3,
+     "pmic_mW": 0.0
+    },
+    "total_mW": 75.8,
+    "amb25": {
+     "cell_max": 29.1,
+     "ptx": 30.1,
+     "board_max": 30.1,
+     "shell_max": 29.3,
+     "inner_max": 30.0
+    },
+    "amb35": {
+     "cell_max": 39.1,
+     "ptx": 40.1,
+     "board_max": 40.1,
+     "shell_max": 39.3,
+     "inner_max": 40.0
+    },
+    "ok": true
+   },
+   "alert": {
+    "wear_steady_inner": 34.17,
+    "shell_peak": 37.86,
+    "inner_peak": 35.42,
+    "ok": true
+   },
+   "ok": true
+  },
+  "13": {
+   "size": 13,
+   "charging_cases": {
+    "nfc": {
+     "sources_mW": {
+      "ptx_mW": 40.8,
+      "coil_mW": 32.2,
+      "shell_mW": 0.0,
+      "cell_mW": 0.3,
+      "pmic_mW": 0.0
+     },
+     "total_mW": 73.2,
+     "amb25": {
+      "cell_max": 28.7,
+      "ptx": 29.7,
+      "board_max": 29.7,
+      "shell_max": 29.0,
+      "inner_max": 29.6
+     },
+     "amb35": {
+      "cell_max": 38.7,
+      "ptx": 39.7,
+      "board_max": 39.7,
+      "shell_max": 39.0,
+      "inner_max": 39.6
+     },
+     "ok": true
+    },
+    "dock": {
+     "sources_mW": {
+      "ptx_mW": 0.0,
+      "coil_mW": 0.0,
+      "shell_mW": 0.0,
+      "pmic_mW": 33.8,
+      "cell_mW": 0.7
+     },
+     "total_mW": 34.5,
+     "amb25": {
+      "cell_max": 26.6,
+      "ptx": 27.4,
+      "board_max": 27.7,
+      "shell_max": 27.2,
+      "inner_max": 27.6
+     },
+     "amb35": {
+      "cell_max": 36.6,
+      "ptx": 37.4,
+      "board_max": 37.7,
+      "shell_max": 37.2,
+      "inner_max": 37.6
+     },
+     "ok": true
+    },
+    "both": {
+     "sources_mW": {
+      "ptx_mW": 40.8,
+      "coil_mW": 32.2,
+      "shell_mW": 0.0,
+      "pmic_mW": 33.8,
+      "cell_mW": 2.0
+     },
+     "total_mW": 108.7,
+     "amb25": {
+      "cell_max": 30.4,
+      "ptx": 32.1,
+      "board_max": 32.1,
+      "shell_max": 31.1,
+      "inner_max": 32.0
+     },
+     "amb35": {
+      "cell_max": 40.4,
+      "ptx": 42.1,
+      "board_max": 42.1,
+      "shell_max": 41.1,
+      "inner_max": 42.0
+     },
+     "ok": true
+    }
+   },
+   "charging": {
+    "sources_mW": {
+     "ptx_mW": 40.8,
+     "coil_mW": 32.2,
+     "shell_mW": 0.0,
+     "cell_mW": 0.3,
+     "pmic_mW": 0.0
+    },
+    "total_mW": 73.2,
+    "amb25": {
+     "cell_max": 28.7,
+     "ptx": 29.7,
+     "board_max": 29.7,
+     "shell_max": 29.0,
+     "inner_max": 29.6
+    },
+    "amb35": {
+     "cell_max": 38.7,
+     "ptx": 39.7,
+     "board_max": 39.7,
+     "shell_max": 39.0,
+     "inner_max": 39.6
+    },
+    "ok": true
+   },
+   "alert": {
+    "wear_steady_inner": 34.16,
+    "shell_peak": 37.83,
+    "inner_peak": 35.41,
+    "ok": true
+   },
+   "ok": true
+  }
+ }
+}

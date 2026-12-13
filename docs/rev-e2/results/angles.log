@@ -1,0 +1,9 @@
+hardware/ring
+GND In1.Cu 14.717048 3.144415 50.4 ['Return copper']
+GND In1.Cu 21.825 1.3 6.1 ['Return copper']
+GND In3.Cu 26.85 4.625 40.4 []
+SPI_MISO In2.Cu 22.375 2.225 46.4 ['teardrop']
+../trial
+GND In1.Cu 14.717048 3.144415 50.4 ['Return copper']
+GND In1.Cu 21.825 1.3 6.1 ['Return copper']
+SPI_MISO In2.Cu 22.375 2.225 46.4 ['teardrop']

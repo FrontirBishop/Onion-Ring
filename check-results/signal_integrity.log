@@ -1,0 +1,28 @@
+Single 50 um track:
+  F.Cu    Z0  68.8 ohm  eps_eff 2.99  5.76 ps/mm
+  In1.Cu  Z0  46.5 ohm  eps_eff 3.42  6.17 ps/mm
+  In2.Cu  Z0  46.9 ohm  eps_eff 3.38  6.13 ps/mm
+  In3.Cu  Z0  44.5 ohm  eps_eff 3.36  6.11 ps/mm
+  In4.Cu  Z0  45.0 ohm  eps_eff 3.38  6.13 ps/mm
+  B.Cu    Z0  59.9 ohm  eps_eff 2.78  5.56 ps/mm
+50 ohm antenna feed: 104 um on F.Cu over In2 GND (In1 cleared), 150 um gap to F.Cu ground
+Coupling at 50 um / 50 um: In3 Kb 0.061 Kf -0.0099; F.Cu Kb 0.133 Kf -0.0074
+Critical length for a 5.0 ns edge: 135 mm (2 ns SPI edges: 54 mm). Longest nets (total copper): I2C_SDA 33.9, MOTOR_EN 33.2, I2C_SCL 32.8, MOTOR_3V0 30.1, ELEC_OUT 28.5, ELEC_REF 28.4, AFE_SYNC 28.2, AFE_CS 27.8
+Nets over the critical length: none
+Digital nets over their critical length: none
+Aggressor/victim parallel runs found: 24
+  PD3_K    <- COIL_A    In3.Cu   1.36 mm at 134 um:   0.09 mV (limit 5) ok
+  ELEC_OUT <- MOTOR_EN  In3.Cu   7.23 mm at  75 um:   0.06 mV (limit 5) ok
+  ECG_INP  <- SPI_MOSI  F.Cu     0.07 mm at 125 um:   0.04 mV (limit 5) ok
+  SPI_SCK  <- SPI_MOSI  In2.Cu   6.25 mm at 125 um:   0.73 mV (limit 360) ok
+  ECG_INP  <- SPI_SCK   F.Cu     0.27 mm at 350 um:   0.01 mV (limit 5) ok
+  BIOZ1    <- SPI_MISO  In1.Cu   0.30 mm at 276 um:   0.01 mV (limit 5) ok
+  SPI_SCK  <- FLASH_CS  F.Cu     0.56 mm at 180 um:   0.16 mV (limit 360) ok
+  I2C_SCL  <- FLASH_CS  In3.Cu   1.31 mm at  76 um:   0.09 mV (limit 360) ok
+  I2C_SCL  <- MOTOR_EN  In1.Cu   0.81 mm at 126 um:   0.06 mV (limit 360) ok
+  SPI_SCK  <- SPI_MISO  F.Cu     0.22 mm at 198 um:   0.04 mV (limit 360) ok
+  IMU_SCL  <- FLASH_CS  In3.Cu   1.15 mm at 250 um:   0.03 mV (limit 360) ok
+  I2C_SCL  <- SPI_MISO  In3.Cu   0.95 mm at 275 um:   0.02 mV (limit 360) ok
+Antenna feed: 3.8 mm in 14 segments, Z0 by layer/width F.Cu 80 um 57 ohm, F.Cu 50 um 69 ohm, F.Cu 104 um 50 ohm; return loss 27.8 dB, mismatch loss 0.01 dB
+  PASS
+SI CHECK PASS

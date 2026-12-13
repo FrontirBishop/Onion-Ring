@@ -1,0 +1,33 @@
+config AS7058A
+	bool "ams OSRAM AS7058A vital-sign front end"
+	default y
+	depends on DT_HAS_AMS_AS7058A_ENABLED
+	select SPI
+
+config MAX30208
+	bool "Analog Devices MAX30208 temperature sensor"
+	default y
+	depends on DT_HAS_MAXIM_MAX30208_ENABLED
+	select I2C
+
+config ONION_EMUL
+	bool "Onion Ring chip emulators driven by the sim/ring fixture"
+	depends on EMUL
+	help
+	  Register-level emulators for the AS7058A, MAX30208, LIS2DUX12 and
+	  nPM1304, so the real drivers run unchanged in native_sim and BabbleSim.
+
+config ONION_FAULTS
+	string "Fault plan for the chip emulators"
+	depends on ONION_EMUL
+	default ""
+	help
+	  Comma-separated faults the emulators inject, each NAME:START-END in
+	  seconds of uptime (END omitted = until the end). Names: skin_nak,
+	  shell_nak (MAX30208 at 0x50 / 0x52 stop answering), accel_nak
+	  (LIS2DUX12), afe_spi (AS7058A transfers fail), batt_low (3.45 V
+	  cell), batt_over (4.42 V), batt_cold (2 C), batt_hot (47.5 C),
+	  ntc_open (battery thermistor open), skin_hot (skin sensor 44 C), off_dock (no dock supply),
+	  pmic_nak (PMIC reads fail), pmic_cfg (charge current register
+	  reads back wrong). Used by
+	  firmware/bsim/run_faults.sh.

@@ -1,0 +1,13 @@
+ok: connected through the Web Bluetooth code path
+ok: ring clock set by the app
+ok: live beats received and shown (30 beats, showing 64 bpm)
+ok: streamed HR matches ground truth (MAE <= 5 bpm) (MAE 0.34 bpm)
+ok: shown value is the last beat sent
+ok: profile set on the ring
+ok: halo colour sent ([10,132,255])
+ok: sync verified by count and CRC (1440 minute records received in 0.2 s, count and CRC verified, ring memory freed.)
+ok: all stored minutes received (ring had 1440)
+ok: ring memory freed after SYNC_ACK
+ok: day summary tiles rendered (49bpm | 61ms | 7h 00 | 20,915 | 146bpm)
+ok: no page errors
+PASS

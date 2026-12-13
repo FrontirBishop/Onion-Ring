@@ -1,0 +1,102 @@
+/* Simulated ring: the real drivers talk to register-level chip emulators on
+ * emulated I2C and SPI buses. Addresses match the schematic. */
+/ {
+	i2c_main: i2c@e0000 {
+		compatible = "zephyr,i2c-emul-controller";
+		reg = <0xe0000 4>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		clock-frequency = <400000>;
+		status = "okay";
+
+		accel: lis2dux12@18 {
+			compatible = "st,lis2dux12";
+			reg = <0x18>;
+			range = <1>;        /* 4 g */
+			odr = <6>;          /* 25 Hz */
+			power-mode = <1>;   /* low power */
+		};
+
+		temp_skin: max30208@50 {
+			compatible = "maxim,max30208";
+			reg = <0x50>;
+		};
+
+		temp_shell: max30208@52 {
+			compatible = "maxim,max30208";
+			reg = <0x52>;
+		};
+
+		pmic: pmic@6b {
+			compatible = "nordic,npm1304";
+			reg = <0x6b>;
+
+			regulators {
+				compatible = "nordic,npm1304-regulator";
+				BUCK1 {
+					regulator-min-microvolt = <1800000>;
+					regulator-max-microvolt = <1800000>;
+				};
+			};
+
+			halo: leds {
+				compatible = "nordic,npm1304-led";
+				nordic,led0-mode = "host";
+				nordic,led1-mode = "host";
+				nordic,led2-mode = "host";
+			};
+
+			/* Rev E3 charge settings (sim/e3/power_safety.md). The charger is off after
+			 * reset: no "charging-enable" here, src/power.c switches it on. */
+			charger: charger {
+				compatible = "nordic,npm1304-charger";
+				term-microvolt = <4300000>;
+				term-warm-microvolt = <4100000>;
+				current-microamp = <13500>;
+				vbus-limit-microamp = <100000>;
+				thermistor-ohms = <10000>;
+				thermistor-beta = <3380>;
+				thermistor-cold-millidegrees = <10000>;
+				thermistor-cool-millidegrees = <15000>;
+				thermistor-warm-millidegrees = <40000>;
+				thermistor-hot-millidegrees = <45000>;
+			};
+		};
+	};
+
+	spi_afe: spi@e1000 {
+		compatible = "zephyr,spi-emul-controller";
+		reg = <0xe1000 4>;
+		#address-cells = <1>;
+		#size-cells = <0>;
+		clock-frequency = <8000000>;
+		status = "okay";
+
+		afe: as7058a@0 {
+			compatible = "ams,as7058a";
+			reg = <0>;
+			spi-max-frequency = <8000000>;
+		};
+	};
+};
+
+/* Image slots so MCUmgr can receive an update into the secondary slot.
+ * In simulation the code does not run from RRAM, so both slots are storage. */
+/delete-node/ &storage_partition;
+/ {
+	chosen {
+		zephyr,code-partition = &slot0_partition;
+	};
+};
+&cpuapp_rram {
+	partitions {
+		slot0_partition: partition@0 {
+			label = "image-0";
+			reg = <0x0 DT_SIZE_K(960)>;
+		};
+		slot1_partition: partition@f0000 {
+			label = "image-1";
+			reg = <0xf0000 DT_SIZE_K(960)>;
+		};
+	};
+};

@@ -1,0 +1,21 @@
+Ref,Pad,Net,Value,X_mm,Y_mm,Side
+AE1,1,SHELL,"Titanium shell, IFA radiator over the flex ground band",1.200,0.900,top
+BT1,+,VBAT,GRP1607030 27mAh 4.35V,29.100,2.100,top
+BT1,-,CELL_T,GRP1607030 27mAh 4.35V,29.100,4.900,top
+E1,1,ELEC_IN,Inner electrode (ECG+),40.000,3.500,bottom
+E2,1,SHELL_RET,Outer electrode (ECG-) = titanium shell contact,2.400,6.100,top
+E3,1,ELEC_REF,Inner electrode (ECG ref),52.000,3.500,bottom
+J50,1,VBUS_DOCK,Dock +5 V pad,28.450,6.100,bottom
+J51,1,GND,Dock GND pad,29.850,6.100,bottom
+L11,1,COIL_A,"Wire coil, 3 turns 0.15 mm, hand-wound",24.800,4.750,top
+L11,2,COIL_B,"Wire coil, 3 turns 0.15 mm, hand-wound",25.500,4.750,top
+M1,+,MOTOR_3V0,C0620BLDCL27 6x2.0 mm,58.450,0.650,top
+M1,-,GND,C0620BLDCL27 6x2.0 mm,58.450,6.350,top
+TP1,1,SWDIO,SWDIO,0.900,3.900,bottom
+TP2,1,SWDCLK,SWDCLK,0.900,4.700,bottom
+TP3,1,SWD_nRESET,nRESET,3.100,4.700,bottom
+TP4,1,UART_TX,UART_TX,3.100,5.500,bottom
+TP5,1,UART_RX,UART_RX,3.100,6.300,bottom
+TP6,1,V1V8,V1V8,3.700,5.200,top
+TP7,1,GND,GND,3.700,6.000,top
+TP50,1,PMIC_SHPHLD,SHPHLD,11.400,6.200,top

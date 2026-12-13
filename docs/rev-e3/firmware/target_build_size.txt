@@ -1,0 +1,4 @@
+[470/471] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+[471/471] Linking C executable zephyr/zephyr.elf
+Memory region         Used Size  Region Size  %age Used
+           FLASH:      232252 B      2036 KB     11.14%

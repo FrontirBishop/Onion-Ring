@@ -1,0 +1,82 @@
+(footprint "Battery"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "BT1"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "3f07b19a-70fe-496a-bb92-6e7a53694ac2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "GRP1607030 27mAh 4.35V"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1660b053-a7a5-4d17-86b6-275cb900c024")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b102df8e-20af-4d84-8c3e-42e97c241d09")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ba4771a2-c4d8-435e-b750-11811073e207")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -1.35 -3.05)
+		(end 1.35 3.05)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c4ffe855-4f46-40bc-9fa0-6bf6255031ea")
+	)
+	(pad "+" smd roundrect
+		(at 0 -1.4)
+		(size 1.6 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "c447d404-a3a6-4954-966d-19566566868c")
+	)
+	(pad "-" smd roundrect
+		(at 0 1.4)
+		(size 1.6 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "ca595ab2-f627-4249-a188-0b608b22ddee")
+	)
+	(embedded_fonts no)
+)

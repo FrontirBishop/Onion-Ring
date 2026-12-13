@@ -1,0 +1,5 @@
+Charging (link efficiency 44%, half the FastHenry best case): ptx 28.1 mW, coil 70.4 mW, shell 14.2 mW, cell 1.5 mW, total 114 mW
+  ambient 25 C: cell max 31.9 C, PTX30W 32.5 C, shell 31.8 C, inner face 32.4 C
+  ambient 35 C: cell max 41.9 C, PTX30W 42.5 C, shell 41.8 C, inner face 42.4 C
+  PASS (cell < 45 C, surfaces < 43 C at 35 C ambient)
+Worn at 35 C ambient, 5 mW average: inner face 34.2 C. 800 ms stalled-motor alert (0.46 W): shell peak 35.6 C, inner face peak 34.6 C -> PASS

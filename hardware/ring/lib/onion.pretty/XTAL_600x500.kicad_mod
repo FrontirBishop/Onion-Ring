@@ -1,0 +1,98 @@
+(footprint "XTAL_600x500"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "Y1"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ba89bfc4-c0de-417f-98c0-8771eb1cd746")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "32 MHz 2016 CL 8 pF"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9c905ff8-f19e-4ecc-9cbb-4a50f6c4754e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b340067-7d9c-46b0-939a-479527b928f9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aa2321a1-e4ae-4cbf-857e-d94cf7b748d0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -1.05 -0.85)
+		(end 1.05 0.85)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a7e6a009-10eb-403f-933d-2bc2ef43bb07")
+	)
+	(pad "" smd roundrect
+		(at -0.7 -0.55)
+		(size 0.6 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "792e6864-6620-49d7-ac06-f03a310c0aaa")
+	)
+	(pad "" smd roundrect
+		(at 0.7 0.55)
+		(size 0.6 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "235af95d-5056-4160-9d90-576e8a749fab")
+	)
+	(pad "1" smd roundrect
+		(at -0.7 0.55)
+		(size 0.6 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "471cbb5d-4a77-40fa-8651-95f4dd8a1072")
+	)
+	(pad "2" smd roundrect
+		(at 0.7 -0.55)
+		(size 0.6 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "859c34ac-9d3f-4ecc-a9cf-93aaa57456a4")
+	)
+	(embedded_fonts no)
+)

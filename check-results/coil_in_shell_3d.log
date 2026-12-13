@@ -1,0 +1,9 @@
+size  6 none     L    177 nH  k 0.594  Q  52.0  eta max 98.2%  shell adds 0.000 ohm
+size  6 closed   L    132 nH  k 0.459  Q  24.5  eta max 89.7%  shell adds 0.170 ohm
+size  6 slotted  L    171 nH  k 0.585  Q  35.4  eta max 95.4%  shell adds 0.120 ohm
+size  9 none     L    210 nH  k 0.445  Q  55.0  eta max 97.7%  shell adds 0.000 ohm
+size  9 closed   L    153 nH  k 0.299  Q  25.0  eta max 88.2%  shell adds 0.196 ohm
+size  9 slotted  L    202 nH  k 0.438  Q  37.0  eta max 95.3%  shell adds 0.140 ohm
+size 13 none     L    254 nH  k 0.325  Q  57.6  eta max 96.9%  shell adds 0.000 ohm
+size 13 closed   L    180 nH  k 0.190  Q  25.4  eta max 86.0%  shell adds 0.228 ohm
+size 13 slotted  L    244 nH  k 0.321  Q  38.6  eta max 94.9%  shell adds 0.164 ohm

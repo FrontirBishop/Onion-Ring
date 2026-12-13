@@ -1,0 +1,194 @@
+{
+ "stack": [
+  [
+   "F.Mask",
+   "Top Solder Mask",
+   0.02,
+   "LPI flex solder mask",
+   3.5,
+   0.02
+  ],
+  [
+   "F.Cu",
+   "copper",
+   0.02,
+   null,
+   null,
+   null
+  ],
+  [
+   "dielectric 1",
+   "core",
+   0.025,
+   "Polyimide, adhesiveless (laser build-up)",
+   3.4,
+   0.004
+  ],
+  [
+   "In1.Cu",
+   "copper",
+   0.012,
+   null,
+   null,
+   null
+  ],
+  [
+   "dielectric 2",
+   "prepreg",
+   0.025,
+   "No-flow bond ply (removed in hinges)",
+   3.6,
+   0.02
+  ],
+  [
+   "In2.Cu",
+   "copper",
+   0.012,
+   null,
+   null,
+   null
+  ],
+  [
+   "dielectric 3",
+   "core",
+   0.025,
+   "Polyimide flex core, adhesiveless",
+   3.4,
+   0.004
+  ],
+  [
+   "In3.Cu",
+   "copper",
+   0.012,
+   null,
+   null,
+   null
+  ],
+  [
+   "dielectric 4",
+   "prepreg",
+   0.025,
+   "No-flow bond ply (removed in hinges)",
+   3.6,
+   0.02
+  ],
+  [
+   "In4.Cu",
+   "copper",
+   0.012,
+   null,
+   null,
+   null
+  ],
+  [
+   "dielectric 5",
+   "core",
+   0.025,
+   "Polyimide, adhesiveless (laser build-up)",
+   3.4,
+   0.004
+  ],
+  [
+   "B.Cu",
+   "copper",
+   0.02,
+   null,
+   null,
+   null
+  ],
+  [
+   "B.Mask",
+   "Bottom Solder Mask",
+   0.02,
+   "LPI flex solder mask",
+   3.5,
+   0.02
+  ]
+ ],
+ "t_full_mm": 0.253,
+ "t_hinge_mm": 0.10400000000000001,
+ "sizes": [
+  {
+   "size": 6,
+   "board_radius_mm": 8.73,
+   "hinge_angle_deg": 30.2,
+   "hinge_radius_mm": 1.52,
+   "hinge_ratio": 14.6,
+   "hinge_strain_pct": 1.61,
+   "cell_ratio": 34.5,
+   "ok": true
+  },
+  {
+   "size": 7,
+   "board_radius_mm": 9.13,
+   "hinge_angle_deg": 28.9,
+   "hinge_radius_mm": 1.59,
+   "hinge_ratio": 15.3,
+   "hinge_strain_pct": 1.54,
+   "cell_ratio": 36.1,
+   "ok": true
+  },
+  {
+   "size": 8,
+   "board_radius_mm": 9.53,
+   "hinge_angle_deg": 27.7,
+   "hinge_radius_mm": 1.66,
+   "hinge_ratio": 15.9,
+   "hinge_strain_pct": 1.48,
+   "cell_ratio": 37.7,
+   "ok": true
+  },
+  {
+   "size": 9,
+   "board_radius_mm": 9.93,
+   "hinge_angle_deg": 26.6,
+   "hinge_radius_mm": 1.73,
+   "hinge_ratio": 16.6,
+   "hinge_strain_pct": 1.42,
+   "cell_ratio": 39.2,
+   "ok": true
+  },
+  {
+   "size": 10,
+   "board_radius_mm": 10.38,
+   "hinge_angle_deg": 25.4,
+   "hinge_radius_mm": 1.8,
+   "hinge_ratio": 17.4,
+   "hinge_strain_pct": 1.36,
+   "cell_ratio": 41.0,
+   "ok": true
+  },
+  {
+   "size": 11,
+   "board_radius_mm": 10.78,
+   "hinge_angle_deg": 24.5,
+   "hinge_radius_mm": 1.87,
+   "hinge_ratio": 18.0,
+   "hinge_strain_pct": 1.31,
+   "cell_ratio": 42.6,
+   "ok": true
+  },
+  {
+   "size": 12,
+   "board_radius_mm": 11.18,
+   "hinge_angle_deg": 23.6,
+   "hinge_radius_mm": 1.94,
+   "hinge_ratio": 18.7,
+   "hinge_strain_pct": 1.26,
+   "cell_ratio": 44.2,
+   "ok": true
+  },
+  {
+   "size": 13,
+   "board_radius_mm": 11.58,
+   "hinge_angle_deg": 22.8,
+   "hinge_radius_mm": 2.01,
+   "hinge_ratio": 19.4,
+   "hinge_strain_pct": 1.22,
+   "cell_ratio": 45.8,
+   "ok": true
+  }
+ ],
+ "layout_violations": [],
+ "ok": true
+}

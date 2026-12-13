@@ -1,0 +1,103 @@
+(footprint "HSNT4_1010"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "ABLIC HSNT-4(1010) 1.0 x 1.0 x 0.4 mm, land pattern per PL004-A-L-SD-2.0. Pins from the top: 1 bottom left, 2 bottom right, 3 top right, 4 top left; 5 = heat sink")
+	(property "Reference" "U15"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d7d3ec8b-e363-4a0f-9dab-af8bb7c906f3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "S-5844A60DB"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2867d83c-e1ba-442d-b3a6-7a8d8944d206")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6dc7ff4b-5268-487b-ba7d-45211f9ec488")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9efdf1e2-42e3-4adc-b03b-bd0b414792e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -0.53 -0.75)
+		(end 0.53 0.75)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cfb765cd-72ed-4a9f-aea0-41f726c455a2")
+	)
+	(pad "1" smd rect
+		(at -0.325 0.515)
+		(size 0.3 0.37)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "90e97954-247f-4a77-81fd-eda88904410e")
+	)
+	(pad "2" smd rect
+		(at 0.325 0.515)
+		(size 0.3 0.37)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "3a884bac-490e-4f76-82c9-721c48efd454")
+	)
+	(pad "3" smd rect
+		(at 0.325 -0.515)
+		(size 0.3 0.37)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "b7f45b64-f814-4f22-9b9a-48845a72cb92")
+	)
+	(pad "4" smd rect
+		(at -0.325 -0.515)
+		(size 0.3 0.37)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "bd36a973-c2b0-45c8-842e-c8552dfc2404")
+	)
+	(pad "5" smd rect
+		(at 0 0 45)
+		(size 0.4 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin -0.07)
+		(thermal_bridge_angle 45)
+		(uuid "363f3f04-c32b-4389-b5b3-7a4cb14dd80f")
+	)
+	(embedded_fonts no)
+)

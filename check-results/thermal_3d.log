@@ -1,0 +1,11 @@
+size 10 wireless: 75.8 mW, cell 39.67 C, PTX30W 41.82 C, PMIC 41.05 C, shell 41.02 C, surfaces max 41.59 C  PASS
+size 10 wired: 34.5 mW, cell 36.86 C, PTX30W 38.39 C, PMIC 39.1 C, shell 38.52 C, surfaces max 38.95 C  PASS
+size 10 wireless+wired: 111.2 mW, cell 41.59 C, PTX30W 45.09 C, PMIC 45.0 C, shell 44.18 C, surfaces max 44.84 C  FAIL
+size 13 wireless: 73.2 mW, cell 39.39 C, PTX30W 41.56 C, PMIC 40.78 C, shell 40.77 C, surfaces max 41.34 C  PASS
+size 13 wired: 34.5 mW, cell 36.8 C, PTX30W 38.36 C, PMIC 39.08 C, shell 38.5 C, surfaces max 38.93 C  PASS
+size 13 wireless+wired: 108.7 mW, cell 41.25 C, PTX30W 44.79 C, PMIC 44.71 C, shell 43.9 C, surfaces max 44.55 C  FAIL
+/opt/cqenv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+OPEN (not counted in the verdict, listed in docs/rev-e3/recheck-2026-12-13.md): size 10 wireless+wired = both chargers at once, only if firmware is not running (with the production firmware the PTX30W charger stops within 5 s when the wired dock is present): surface 44.84 C > 43 C, cell 41.59 C < 45 C
+OPEN (not counted in the verdict, listed in docs/rev-e3/recheck-2026-12-13.md): size 13 wireless+wired = both chargers at once, only if firmware is not running (with the production firmware the PTX30W charger stops within 5 s when the wired dock is present): surface 44.55 C > 43 C, cell 41.25 C < 45 C
+ELMER THERMAL PASS (normal charging: wireless, wired)

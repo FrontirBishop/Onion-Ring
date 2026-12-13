@@ -1,0 +1,10 @@
+** Drc report for onion_ring.kicad_pcb **
+** Created on 2026-12-12T09:49:41+0000 **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

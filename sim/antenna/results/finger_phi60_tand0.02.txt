@@ -1,0 +1,4 @@
+case finger phantom, short at 60 deg
+S11 at 2.44 GHz -2.7 dB; best -6.0 dB at 2.610 GHz
+Zin at 2.44 GHz 82.9 +133.4j ohm
+radiation efficiency -10.6 dB (8.7%); total as fed -13.9 dB

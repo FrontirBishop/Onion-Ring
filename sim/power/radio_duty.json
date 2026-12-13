@@ -1,0 +1,50 @@
+{
+ "advertising": {
+  "seconds": 0.12,
+  "events": 3,
+  "events_per_s": 24.91,
+  "tx_us_per_event": 688.3,
+  "rx_us_per_event": 249.0,
+  "tx_bytes": 224,
+  "rx_bytes": 39,
+  "uc_per_event": 5.198,
+  "avg_ua": 129.5
+ },
+ "streaming": {
+  "seconds": 122.3,
+  "events": 2446,
+  "events_per_s": 20.0,
+  "tx_us_per_event": 45.2,
+  "rx_us_per_event": 62.2,
+  "tx_bytes": 13561,
+  "rx_bytes": 12266,
+  "uc_per_event": 1.049,
+  "avg_ua": 21.0
+ },
+ "sync": {
+  "seconds": 1.556,
+  "events": 44,
+  "events_per_s": 28.28,
+  "tx_us_per_event": 59.7,
+  "rx_us_per_event": 96.3,
+  "tx_bytes": 375,
+  "rx_bytes": 566,
+  "uc_per_event": 1.264,
+  "avg_ua": 35.7
+ },
+ "dfu": {
+  "seconds": 6.263,
+  "events": 836,
+  "events_per_s": 133.48,
+  "tx_us_per_event": 78.8,
+  "rx_us_per_event": 360.8,
+  "tx_bytes": 11655,
+  "rx_bytes": 64679,
+  "uc_per_event": 2.238,
+  "avg_ua": 298.7
+ },
+ "bulk": {
+  "us_per_byte": 3.977,
+  "throughput_kBps": 10.33
+ }
+}

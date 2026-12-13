@@ -1,0 +1,91 @@
+(footprint "TVS"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "D32"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d4ffa786-479a-4d46-af50-fcef960db57d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "PESD5V0H1BSF"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ad585079-05e6-41ee-b715-d0be890ba32a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98987ca3-656f-46af-bef4-d3db78c6e78f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fea07f40-c208-46a2-b20e-eaa846686f4b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -0.45 -0.2)
+		(end 0.45 0.2)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "06d2c002-540c-476d-93ec-95897bcacac9")
+	)
+	(pad "1" smd rect
+		(at -0.2 0)
+		(size 0.2 0.28)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "dee38c10-a6af-48fb-a25c-5975e5b06948")
+	)
+	(pad "2" smd rect
+		(at 0.2 0)
+		(size 0.2 0.28)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 45)
+		(uuid "a90a09d2-fbbf-4b2a-8962-ca7571bce3f7")
+	)
+	(descr "SOD962 (DSN0603-2): Nexperia lands 0.20 x 0.28 at 0.40, stencil aperture 0.256 x 0.256")
+	(pad "" smd rect
+		(at -0.20800000000000002 0)
+		(size 0.256 0.256)
+		(layers "F.Paste")
+	)
+	(pad "" smd rect
+		(at 0.20800000000000002 0)
+		(size 0.256 0.256)
+		(layers "F.Paste")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,82 @@
+(footprint "Photodiode"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "PD1"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "dc625c19-184d-4bfb-bf34-79da07bccbae")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SFH 2704"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16b9f669-c4c5-49cd-a590-a18eb072b9e4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf5a8470-f5a7-416b-a1f4-06f5a1e1a9e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "41ea3bde-b7d8-466d-934b-4fa5e5013a9d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -1.05 -0.95)
+		(end 1.05 0.95)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "4af2c20a-f29d-4684-9e79-c2c1df0e7ca4")
+	)
+	(pad "A" smd roundrect
+		(at 0 0.7)
+		(size 1.9 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "5a0f2b81-2f10-4263-82f6-e81f1f5a452d")
+	)
+	(pad "K" smd roundrect
+		(at 0 -0.7)
+		(size 1.9 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "0a64a527-fd07-43fb-a1c8-23d0603c7d94")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,25 @@
+Stack-up: 253 um over islands and under the cell, 104 um in hinges (core 49 um + coverlay)
+  F.Mask         20.0 um  LPI flex solder mask
+  F.Cu           20.0 um  
+  dielectric 1   25.0 um  Polyimide, adhesiveless (laser build-up)
+  In1.Cu         12.0 um  
+  dielectric 2   25.0 um  No-flow bond ply (removed in hinges)
+  In2.Cu         12.0 um  
+  dielectric 3   25.0 um  Polyimide flex core, adhesiveless
+  In3.Cu         12.0 um  
+  dielectric 4   25.0 um  No-flow bond ply (removed in hinges)
+  In4.Cu         12.0 um  
+  dielectric 5   25.0 um  Polyimide, adhesiveless (laser build-up)
+  B.Cu           20.0 um  
+  B.Mask         20.0 um  LPI flex solder mask
+size  R board  hinge angle  hinge R  R/t hinge  strain  R/t cell  verdict
+   6    8.73      30.2 deg    1.52      14.6   1.61 %     34.5  PASS
+   7    9.13      28.9 deg    1.59      15.3   1.54 %     36.1  PASS
+   8    9.53      27.7 deg    1.66      15.9   1.48 %     37.7  PASS
+   9    9.93      26.6 deg    1.73      16.6   1.42 %     39.2  PASS
+  10   10.38      25.4 deg    1.80      17.4   1.36 %     41.0  PASS
+  11   10.78      24.5 deg    1.87      18.0   1.31 %     42.6  PASS
+  12   11.18      23.6 deg    1.94      18.7   1.26 %     44.2  PASS
+  13   11.58      22.8 deg    2.01      19.4   1.22 %     45.8  PASS
+hinge copper outside In2/In3 or vias in hinges: 0
+FLEX CHECK PASS

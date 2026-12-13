@@ -1,0 +1,74 @@
+[
+ {
+  "case": "As designed (27 mAh, motor)",
+  "stack_median_mm": 3.077,
+  "min_band_97_mm": 3.2,
+  "min_band_999_mm": 3.25,
+  "arc_need_median_mm": 64.8,
+  "arc_fit_pct_by_size": {
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 73.4,
+   "10": 100.0,
+   "11": 100.0,
+   "12": 100.0,
+   "13": 100.0
+  },
+  "smallest_size": 10
+ },
+ {
+  "case": "No motor, 27 mAh",
+  "stack_median_mm": 3.077,
+  "min_band_97_mm": 3.2,
+  "min_band_999_mm": 3.25,
+  "arc_need_median_mm": 59.4,
+  "arc_fit_pct_by_size": {
+   "6": 0.0,
+   "7": 100.0,
+   "8": 100.0,
+   "9": 100.0,
+   "10": 100.0,
+   "11": 100.0,
+   "12": 100.0,
+   "13": 100.0
+  },
+  "smallest_size": 7
+ },
+ {
+  "case": "No motor, 19 mAh",
+  "stack_median_mm": 2.973,
+  "min_band_97_mm": 3.1,
+  "min_band_999_mm": 3.15,
+  "arc_need_median_mm": 59.4,
+  "arc_fit_pct_by_size": {
+   "6": 0.0,
+   "7": 100.0,
+   "8": 100.0,
+   "9": 100.0,
+   "10": 100.0,
+   "11": 100.0,
+   "12": 100.0,
+   "13": 100.0
+  },
+  "smallest_size": 7
+ },
+ {
+  "case": "Motor, 19 mAh",
+  "stack_median_mm": 2.973,
+  "min_band_97_mm": 3.1,
+  "min_band_999_mm": 3.15,
+  "arc_need_median_mm": 64.5,
+  "arc_fit_pct_by_size": {
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 100.0,
+   "10": 100.0,
+   "11": 100.0,
+   "12": 100.0,
+   "13": 100.0
+  },
+  "smallest_size": 9
+ }
+]

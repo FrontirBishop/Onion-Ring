@@ -1,0 +1,17 @@
+Closest parts to the wire (gap from the bundle edge to the part body, mm):
+  D32                    -0.225  flat  CROSSED: 0201-size TVS, 0.30 mm high; flat bundle on top reaches 0.45 mm of the 0.75 mm inner layer
+  D30                     0.034  flat
+  PD2                     0.035  flat
+  TP5                     0.040  stack
+  E3                      0.067  flat
+  Q11 (shell side, lead)  0.075  lead
+  D34 (shell side, lead)  0.080  lead
+  E1                      0.080  flat
+  Q10 (shell side, lead)  0.100  lead
+  PD3                     0.127  stack
+  U5                      0.148  flat
+  D31                     0.170  stack
+  D33                     0.220  stack
+  C37                     0.225  flat
+Wire on the board per turn: 63.4 mm (strip is 58.9 mm)
+COIL LANE PASS

@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.20.0)
+find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
+project(onion_phone_sim)
+
+target_include_directories(app PRIVATE ../lib ../common)
+target_sources(app PRIVATE src/main.c ../lib/ring_proto.c)
+
+if(DEFINED DFU_IMAGE_H)
+  target_compile_definitions(app PRIVATE DFU_IMAGE_H="${DFU_IMAGE_H}")
+endif()
+foreach(opt HR_MISSING_OK EXPECT_HEALTH DFU_DROP_AT DFU_CORRUPT_AT LINGER_S START_DELAY_S)
+  if(DEFINED ${opt})
+    target_compile_definitions(app PRIVATE ${opt}=${${opt}})
+  endif()
+endforeach()

@@ -1,0 +1,6 @@
+d_00: @00:00:00.052422  [00:00:00.052,422] <inf> power: on the dock
+d_00: @00:00:00.052422  [00:00:00.052,422] <inf> power: charging enabled: 3945 mV, 27.0 C
+d_00: @00:00:00.052422  [00:00:00.052,422] <inf> power: battery 3945 mV (62 %), thermistor 27.0 C, on the dock
+d_00: @00:00:02.173328  [00:00:02.173,328] <inf> sensors: halo LEDs lit: R-B
+d_00: @00:00:02.274412  [00:00:02.274,412] <inf> sensors: halo LEDs lit: ---
+d_00: @00:00:02.937412  [00:00:02.937,412] <inf> haptic: haptic pattern 2 done: 650 ms, motor on 500 ms

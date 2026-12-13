@@ -1,0 +1,3 @@
+- It cannot stop heat that comes from inside the cell (internal short). It also disconnects the ring whenever the tab is above its trip point for any reason (a hot car), and reconnects by itself about 10 C lower.
+- Not modelled: the 0.4 mm part's own lag to the tab copper (a few seconds), contact resistance of the tab weld, three-dimensional heat flow across the 7 mm width.
+

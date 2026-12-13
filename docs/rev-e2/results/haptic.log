@@ -1,0 +1,2 @@
+PWM alias 0, BAS 80, inferred mV 4140, software peak 724/1000, PWM request peak 0/1000, nonzero command duration 0 of 8000 ms
+PWM alias 1, BAS 80, inferred mV 4140, software peak 724/1000, PWM request peak 724/1000, nonzero command duration 7950 of 8000 ms

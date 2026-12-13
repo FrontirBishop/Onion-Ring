@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.kicad_pcb-bak
+*-backups/
+fp-info-cache
+build/
+.DS_Store
+data/
+sim/render/_mesh/
+mech/*.log

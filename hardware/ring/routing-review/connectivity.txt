@@ -1,0 +1,1 @@
+92 multi-pin schematic nets, 150 named PCB nets, 0 differences

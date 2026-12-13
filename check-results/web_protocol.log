@@ -1,0 +1,9 @@
+ok 1 beat frame
+ok 2 ppg int24 and 48-bit time
+ok 3 accel
+ok 4 minute records
+ok 5 missing skin temperature and the GET_INFO health byte
+ok 6 crc and END
+ok 7 frame round trip
+ok 8 commands
+8 passed

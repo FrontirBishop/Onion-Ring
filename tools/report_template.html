@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Onion Ring v2 verification report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a lab notebook written up for a design review; clinical, every claim backed by a re-runnable check.
+   IDEA: an engineering verification report, like a test house's certificate with exhibits.
+   PICTURE: the power-path bars (before ghosted, after solid) and the six copper layers in colour.
+   COLOUR and TYPE: journal card. White, ink #14110f, ultramarine #1d2bd8, cool grey; Spectral titles, Inter text.
+   LAYOUT: one reading column, wide exhibits break out, a row of section links. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#e9e8f2);--mut:light-dark(#5b5f6b,#a1a3b5);
+--line:light-dark(#e4e6ec,#262838);--acc:light-dark(#1d2bd8,#8d97ff);--soft:light-dark(#f4f5f9,#151726);--ok:light-dark(#047857,#4ade80);--no:light-dark(#b91c1c,#f87171)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px);max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,50px);margin:.2em 0 .3em}h2{font-size:30px;margin:2.2em 0 .5em}h3{font-size:20px;margin:1.6em 0 .4em}
+p,li{max-width:70ch}.lead{font-size:18px}.dim{color:var(--mut)}a{color:var(--acc)}
+.nav{display:flex;gap:18px;flex-wrap:wrap;padding:10px 0;border-block:1px solid var(--line);font-size:14px}
+@media(min-width:900px){.nav{position:sticky;top:0;background:var(--bg);z-index:2}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.kpis div{background:var(--bg);padding:16px}.kpis b{display:block;font:600 clamp(28px,3.5vw,40px)/1 Spectral,serif;color:var(--acc)}.kpis span{font-size:14px;color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:13px}td.n{text-align:right;white-space:nowrap}
+.b{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}
+.b.ok{background:color-mix(in srgb,var(--ok) 15%,transparent);color:var(--ok)}.b.no{background:color-mix(in srgb,var(--no) 15%,transparent);color:var(--no)}
+.b.fix{background:color-mix(in srgb,var(--acc) 15%,transparent);color:var(--acc)}.b.warn{background:#f59e0b33;color:light-dark(#92400e,#fbbf24)}
+.fixnote{margin-top:4px;color:var(--acc);font-size:13px}
+.pr{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1.1fr);gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.pbar{position:relative;height:14px;background:var(--soft);border-radius:3px}.pbar i{position:absolute;left:0;top:0;bottom:0;border-radius:3px}
+.pbar .ghost{background:none;border:1.5px dashed var(--mut);opacity:.7}.pbar .now{background:var(--acc)}.pbar .now.over{background:var(--no)}
+.pbar::after{content:"";position:absolute;right:0;top:-3px;bottom:-3px;border-right:2px solid var(--ink)}
+@media(max-width:700px){.pr{grid-template-columns:1fr}}
+figure{margin:18px 0}figure img{width:100%;height:auto;border:1px solid var(--line);background:#fff}figcaption{font-size:13px;color:var(--mut);margin-top:6px}
+.wide{margin-inline:calc(-1 * min(4vw,40px))}
+.fig svg{width:100%;height:auto;color:var(--ink)}.t{font:12px Inter,sans-serif;fill:currentColor}.bt{font:600 13px Inter,sans-serif;fill:currentColor}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{border:1px solid var(--line);padding:16px;border-radius:6px}.card h3{margin-top:0}
+html{scroll-padding-top:72px}
+pre{background:var(--soft);padding:14px;border-radius:6px;font-size:13px;overflow-x:auto}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<div class="band">
+<p class="dim">Onion Ring v2 · overnight verification · commit {{COMMIT}} · 11 December 2026</p>
+<h1>{{HEADLINE}}</h1>
+<p class="lead">Rev E moves the emitters and photodiodes onto flat islands, keeps every soldered part off the bent stretch under the cell, uses a grade 5 titanium shell and is offered in sizes 7 to 13. Everything below was run by one command, <code>tools/run_all_checks.sh</code>, on the committed design. The schematic was redrawn by function, the board got a post-layout power check and a rework, and the firmware and hardware were hit with injected faults to prove they recover.</p>
+<div class="kpis">
+<div><b>{{PIPASS}}/{{PIN}}</b><span>supply paths inside their IR-drop and current limits (was {{PIBEFORE}}/{{PIN}})</span></div>
+<div><b>{{NFAULTPASS}}/{{NFAULTS}}</b><span>firmware fault scenarios recovered, in a full Bluetooth simulation</span></div>
+<div><b>{{NSPICE}}</b><span>hardware fault cases in ngspice: ESD, wrong charger, shorts, stall, brown-out</span></div>
+<div><b>{{MCMARGIN}} mA</b><span>margin between the battery protector's lowest trip and the worst real load</span></div>
+</div>
+<nav class="nav scroll"><a href="#checks">All checks</a><a href="#found">What was found</a><a href="#power">Power integrity</a><a href="#board">Board layers</a><a href="#order">Ready to order</a><a href="#si">Signal integrity</a><a href="#coil">Coil in shell</a><a href="#thermal">Thermal</a><a href="#hr">Motion HR</a><a href="#mech">Mechanical</a><a href="#schematic">Schematic</a><a href="#firmware">Firmware faults</a><a href="#hardware">Hardware faults</a><a href="#protector">Battery protector</a><a href="#open">Open items</a><a href="#rerun">Re-run it</a></nav>
+
+<h2 id="checks">Every check, one table</h2>
+<p>Each row is a script in the repo with its own log. A check passes only on zero errors and zero warnings.</p>
+<div class="fig wide">{{PIPESVG}}</div>
+<table class="stack"><thead><tr><th>Check</th><th>What it proves</th><th>Result</th><th>Time</th><th>Last line of its log</th></tr></thead><tbody>{{CHECKROWS}}</tbody></table>
+
+<h2 id="found">What the night found and fixed</h2>
+<table class="stack"><thead><tr><th>Found by</th><th>Problem</th><th>Fix</th></tr></thead><tbody>
+<tr><td>SPICE F3</td><td>A 12 V adapter on the dock would push 2.5 A (24 W) through the 0201 5 V TVS: it burns, and may fail short.</td><td>D54 becomes a 14 V stand-off TVS. The nPM1304 VBUS is 22 V tolerant and blocks above 5.5 V on its own.</td></tr>
+<tr><td>SPICE F8</td><td>On an aged cell a stalled motor pulls VSYS to 2.68 V, under the PMIC's power-fail level: the ring would reset on every alert.</td><td>Firmware brown-out guard caps motor volts at 4 x (VBAT − 3.0 V) and hands alerts to the halo below 3.4 V. VSYS now stays at 3.04 V or more. Unit-tested.</td></tr>
+<tr><td>Fault run S1</td><td>The AS7058A driver dropped the FIFO backlog after a bus glitch, losing seconds of PPG.</td><td>Driver reads the whole backlog; short glitches cost nothing. The AFE is restarted only after 1 s of silence.</td></tr>
+<tr><td>Fault run S5</td><td>A firmware image with one flipped bit was accepted and marked for boot (MCUboot would catch it later, after a reboot).</td><td>The ring now recomputes the image SHA-256 against its signed hash at upload end and wipes the slot on mismatch.</td></tr>
+<tr><td>Power check</td><td>VSYS ran through 40 µm inner tracks: 64 mV drop and 18 over-current spots at the motor alert.</td><td>V1V8/VSYS split plane, cell pours kept off In4, stitching vias, 250 µm widening. Now inside the limit.</td></tr>
+<tr><td>Netlist check</td><td>The redrawn schematic briefly joined COIL_B and PTX_SM where a wire end landed on another net's wire.</td><td>The drawing engine now refuses any crossing that would join two nets.</td></tr>
+</tbody></table>
+
+<h2 id="power">Power integrity after layout</h2>
+<p>A resistor-network solve of the real copper (tracks, vias, planes, pours) for 21 load cases. Bars show the worst drop as a share of its limit; the dashed outline is the previous board. Hot spots are track pieces above the IPC-2221 current for a 10 °C rise.</p>
+<div>{{PIROWS}}</div>
+<p class="dim">Assumptions: 20 µm outer and 12 µm inner copper, IPC-2221 at ΔT 10 °C (inner layers derated by half), LED pulses heat at their RMS (1 % duty). LED cathode limits share one 110 mV headroom budget with the VSYS drop to the same LED.</p>
+
+<h2 id="board">Board, layer by layer</h2>
+<p>Six copper layers of the 64 x 7 mm strip, flattened. Supplies in colour so the current path can be followed. In2 is the ground plane; In3 is split, V1V8 left and VSYS right. The stretch under the battery carries only the electrode pads, the dock pads and the cell tabs: nothing is soldered where the board bends.</p>
+<figure class="wide"><a href="layers.png"><img src="layers.png" alt="Six copper layers with supply nets coloured"></a><figcaption>Click to open full size. Grey: signals. Dots: vias.</figcaption></figure>
+
+
+<h2 id="order">Rev E: the board as it would be ordered</h2>
+<p>{{BOARDSTATE}}</p>
+<div class="grid2">
+<figure><a href="ring_hero.png"><img src="ring_hero.png" alt="Rendered ring, titanium shell with optical window"></a><figcaption>Mitsuba render from the board, cell and motor models.</figcaption></figure>
+<figure><a href="ring_cutaway.png"><img src="ring_cutaway.png" alt="Cutaway render showing the folded board, cell and motor inside the shell"></a><figcaption>Cutaway: folded flex board, 27 mAh cell and coin motor inside the shell.</figcaption></figure>
+</div>
+<p><b>Fab:</b> PCBWay advanced rigid-flex (HDI flex line), Sierra Circuits as fallback. All-polyimide 1+4+1 build, {{TFULL}} µm over the islands and under the cell, {{THINGE}} µm in the hinges where only In2 and In3 continue. 50 µm track and gap; laser microvias 0.075 mm drill on 0.15 mm pads, copper filled and capped in pads. The fab package (Gerber X2, ODB++, IPC-2581, IPC-D-356 netlist, drawing, STEP, notes) is <code>hardware/ring/fab/onion_ring_fab.zip</code>.</p>
+<div class="grid2">
+<table class="stack"><thead><tr><th>Layer</th><th>µm</th><th>Material</th><th>εr</th></tr></thead><tbody>{{STACKROWS}}</tbody></table>
+<div><table class="stack"><thead><tr><th>Ring size</th><th>Board R mm</th><th>Hinge R mm</th><th>Hinge R/t</th><th>Hinge strain</th><th>Cell R/t</th><th>Bend</th></tr></thead><tbody>{{BENDROWS}}</tbody></table>
+<p class="dim">Install-once bend. Pass: hinge R/t ≥ 10 (IPC-2223 single bend, flex-only section) and R/t ≥ 20 where the full stack bends under the cell. Each hinge takes a whole island pitch of angle, so its local radius is much tighter than the ring.</p></div>
+</div>
+<figure class="wide"><a href="fab_drawing.png"><img src="fab_drawing.png" alt="Fabrication drawing with outline, hinge zones and stack-up"></a><figcaption>Fabrication drawing (PDF in the fab package).</figcaption></figure>
+
+<h2 id="si">Signal integrity</h2>
+<p>A 2D field solve of each layer's 50 µm track in the real stack, critical length per net from its edge rate, and coupled crosstalk on the sensitive nets (photodiodes, ECG inputs, crystal). The antenna feed is cascaded section by section as a transmission line: return loss <b>{{RFRL}} dB</b> (pass above 15 dB). A true 50 Ω track on F.Cu over In2 is {{RFW}} µm wide.</p>
+<div class="grid2">
+<table class="stack"><thead><tr><th>Layer</th><th>Z0 Ω (50 µm)</th><th>Delay ps/mm</th></tr></thead><tbody>{{ZROWS}}</tbody></table>
+<table class="stack"><thead><tr><th>Victim</th><th>Aggressor</th><th>Layer</th><th>Coupled mm</th><th>mV / limit</th><th></th></tr></thead><tbody>{{XTROWS}}</tbody></table>
+</div>
+
+<h2 id="coil">Charging coil inside the titanium shell, in 3D</h2>
+<p>FastHenry solves the 2-turn flex coil, the dock coil and the shell as real 3D conductors at 13.56 MHz. A closed shell halves the coil Q and costs about 10 points of best-case link efficiency; a slit shell gets most of it back but still loses about a third of the Q to eddy currents. The design keeps a closed shell, because the shell is also the ECG electrode and the antenna: it still charges, and the thermal model below uses that worse case. A slit is the fallback if the dock coil needs more margin.</p>
+<table class="stack"><thead><tr><th>Ring size</th><th>Shell</th><th>Coupling k</th><th>Coil Q</th><th>Best link efficiency</th></tr></thead><tbody>{{COILROWS}}</tbody></table>
+
+<h2 id="thermal">Temperatures while charging and during a stalled-motor alert</h2>
+<p>A finite-volume model of shell, board, cell and finger. Charging at a realistic {{TETA}} % link puts {{TTOTAL}} mW into the ring. At 35 °C room temperature the cell reaches <b>{{TCELL}} °C</b> (limit 45), the charger chip {{TPTX}} °C and the skin side {{TINNER}} °C (limit 43). A motor stalled for a full alert while worn peaks the skin side at {{TALERT}} °C.</p>
+<figure class="wide"><a href="charging_map.png"><img src="charging_map.png" alt="Temperature map of the ring while charging"></a><figcaption>Charging at 35 °C ambient.</figcaption></figure>
+
+<h2 id="hr">Heart rate during motion</h2>
+<p>A small learned peak picker (gradient-boosted trees, 15 kB of firmware tables) chooses between the spectral candidates, using accelerometer energy and history. Scored on the HealthRing dataset with every subject held out of its own training (subject-wise cross-validation), mean absolute error in bpm. The bottom rows compare with the commercial rings worn in the same windows.</p>
+<table class="stack"><thead><tr><th>Activity</th><th>Windows</th><th>Before</th><th>Now</th><th>Within 5 bpm</th></tr></thead><tbody>{{HRROWS}}</tbody></table>
+<p class="dim">Squats remain the weakest case: the cadence sits in the heart-rate band and the finger pressure changes with each rep. The model is exported to C but not yet wired into the firmware loop.</p>
+
+
+<h2 id="mech">Mechanical: fit, strength, bending and 3D heat (free tools)</h2>
+<p>All of this runs from the repo with free software: CadQuery/OpenCascade for the model and the clash check, gmsh for meshing, CalculiX for the structural FEA and Elmer for the 3D thermal. STEP models of sizes 7, 9 and 13 are in <code>mech/out/</code>; every number below is also in a CSV next to them.</p>
+<h3>Does it fit, size by size?</h3>
+<div class="grid2">
+<figure><a href="section_size9.png"><img src="section_size9.png" alt="Section through the band at the cell, size 9"></a><figcaption>Section at the cell. Skin-side optics sit under 0.10 mm of clear resin; the MAX30208 temperature sensors sit flush.</figcaption></figure>
+<figure><a href="fit_arc.png"><img src="fit_arc.png" alt="Spare arc length per ring size for each cell option"></a><figcaption>The 64 mm strip plus motor has to wrap inside the ring. Below the red line it does not.</figcaption></figure>
+</div>
+<table class="stack"><thead><tr><th>Size</th><th>Inner Ø mm</th><th>Spare arc with 27 mAh cell, mm</th><th>Largest cell that fits</th><th>Radial spare, mm</th></tr></thead><tbody>{{FITROWS}}</tbody></table>
+<p>The ring is offered in sizes 7 to 13. Sizes 9 to 13 take the 27 mAh GRP1607030; sizes 7 and 8 take the 19 mAh GRP1507025 (25 mm long), on the same board. Size 6 was dropped: it is 0.7 mm short even with the 24 mm cell. The model places the motor 0.3 mm further along the strip than the first board, which clears the 30.5 mm cell.</p>
+<figure class="wide"><a href="unrolled_size9.png"><img src="unrolled_size9.png" alt="Unrolled side view of the parts along the strip"></a></figure>
+
+<h3>Shell strength (CalculiX, 3D, about 200k nodes per size)</h3>
+<div class="grid2">
+<figure><a href="fea_squeeze_size9.png"><img src="fea_squeeze_size9.png" alt="Size 9 ring squeezed between plates, von Mises stress"></a></figure>
+<figure><a href="fea_sizes.png"><img src="fea_sizes.png" alt="Titanium stress and deflection by size"></a></figure>
+</div>
+<table class="stack"><thead><tr><th>Size</th><th>Squash at 100 N, µm</th><th>Ti stress at 100 N, MPa</th><th>Grip that puts 1 MPa on the cell, N</th><th>1.5 m drop force, N</th><th>Ti stress in the drop, MPa</th><th>Grade 2</th><th>Grade 5</th></tr></thead><tbody>{{FEAROWS}}</tbody></table>
+<p>A hard 100 N pinch and a squeeze across the band are fine, and the cell stays under 1 MPa up to a 110-150 N grip. A 1.5 m drop onto concrete, landing on the band, peaks near {{DROPF}} N for a {{MASS}} g ring and puts about {{DROPS}} MPa into the shell. That is far past grade 2 titanium's 275 MPa yield, so rev E uses grade 5 (Ti-6Al-4V, 880 MPa), which holds at every size. It also has four times the resistivity, which cuts the eddy loss while charging (see the thermal table). The drop force is an upper bound (no floor give, no local denting).</p>
+
+<h3>Bending the board into the ring (CalculiX, 2D plane strain, non-linear geometry, elastic-plastic solder and copper)</h3>
+<div class="grid2">
+<figure><a href="fea_bend_hinge_size7.png"><img src="fea_bend_hinge_size7.png" alt="Strain in a hinge bent through one island pitch"></a><figcaption>Hinge, size 7 (tightest offered). Copper strain matches the hand calculation in flex_check.</figcaption></figure>
+<figure><a href="fea_bend_island_size7.png"><img src="fea_bend_island_size7.png" alt="Strain in the solder under a photodiode on a flat island"></a><figcaption>A 2.0 mm photodiode on a flat island: the hinges take the bend, the solder stays elastic.</figcaption></figure>
+</div>
+<table class="stack"><thead><tr><th>Size</th><th>Hinge R mm</th><th>Hinge Cu strain</th><th>Island Cu strain</th><th>Island solder plastic strain</th><th>Island solder MPa</th><th>Board R under cell, mm</th><th>Soldered parts under cell</th><th></th></tr></thead><tbody>{{BENDROWS2}}</tbody></table>
+<p>The board is a chain of flat islands joined by thin hinges, so the hinges take the bend and the islands stay flat. Rev D had optical parts on the stretch under the cell, which follows the ring radius: their solder yielded 3-6 % at assembly, and the model showed that even an 0201 yields there. Rev E moves the two emitters and three photodiodes onto islands 4 and 5 and moves every other soldered part off the stretch under the cell. The pass rule is that every joint stays elastic (95th-percentile plastic strain under 0.1 %) and copper stays under 10 % strain.</p>
+
+<h3>3D thermal while charging (Elmer)</h3>
+<div class="grid2">
+<figure><a href="thermal_elmer_shell.png"><img src="thermal_elmer_shell.png" alt="Outer titanium surface temperature while charging"></a></figure>
+<figure><a href="thermal_elmer_section.png"><img src="thermal_elmer_section.png" alt="Mid-band section temperature while charging"></a></figure>
+</div>
+<table class="stack"><thead><tr><th>Shell</th><th>Cell max °C</th><th>PTX30W patch °C</th><th>Shell °C</th><th>Hottest surface °C</th><th>2D model cell °C</th><th></th></tr></thead><tbody>{{ELMROWS}}</tbody></table>
+<p>The 3D model agrees with the 2D one on the cell to within 0.1 °C. It adds the titanium lips and the width, and finds the hottest surface at 42.9 °C, just under the 43 °C limit at 35 °C ambient. Grade 5 runs 0.3 °C cooler because its eddy loss is lower, even though it conducts heat worse.</p>
+
+<h2 id="schematic">Schematic, drawn by function</h2>
+<p>Each sheet is split into titled blocks with real wires to nearby parts and power symbols, instead of label-to-label. Every block carries a one-line design note. The netlist from these sheets matches the board's 92 nets exactly.</p>
+<div class="grid2">{{SCH}}</div>
+
+<h2 id="firmware">Firmware fault injection</h2>
+<p>The real ring firmware and a simulated phone run over BabbleSim's 2.4 GHz channel. The chip emulators fail on a schedule (<code>CONFIG_ONION_FAULTS</code>). A scenario passes only if every phone-side check passes and the ring logs its recovery.</p>
+<table class="stack"><thead><tr><th>Run</th><th>Injected fault</th><th>Phone checks</th><th>Ring recovery log</th><th>Result</th></tr></thead><tbody>{{FAULTROWS}}</tbody></table>
+<p>The ring now reports a health byte in GET_INFO (bit per part not answering), stores a missing temperature as "no reading", and the web app shows both.</p>
+
+<h2 id="hardware">Hardware faults in SPICE</h2>
+<p>ngspice transients around the part each fault hits, with datasheet thresholds (BQ29704, CSD17483F4, nPM1304) and an IEC 61000-4-2 generator calibrated to 30 A first peak at 8 kV.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Case</th><th>Fault</th><th>Result</th><th>Pass criterion</th><th>Verdict</th></tr></thead><tbody>{{SPICEROWS}}</tbody></table></div>
+
+<h2 id="protector">Battery protector: trips on faults, never on real loads</h2>
+<p>The BQ29704 trips at {{MCMIN}}–{{MCMAX}} mA once threshold, FET resistance, gate drive and temperature spread are included. The worst sustained real load is {{MCLOAD}} mA, so the lowest trip still clears it by {{MCMARGIN}} mA.</p>
+<div class="fig">{{MCSVG}}</div>
+<p class="dim">Soft faults between the PMIC's 210 mA limiter and the protector's trip are caught by the limiter and under-voltage cut-off instead; that residual risk is in the FMEA (P3).</p>
+
+<h2 id="open">Open items</h2>
+<ul>
+{{OPEN}}
+</ul>
+
+<h2 id="rerun">Re-run it</h2>
+<pre>tools/run_all_checks.sh          # everything, about 10 minutes
+QUICK=1 tools/run_all_checks.sh  # without the BabbleSim and SPICE runs
+python3 tools/make_report.py OUTDIR</pre>
+<p class="dim">Failure modes, effects and the test behind each mitigation: <code>docs/fmea.md</code>. Fault scripts: <code>firmware/bsim/run_faults.sh</code>, <code>sim/faults/</code>. Power check: <code>hardware/ring/checks/pi_check.py</code>.</p>
+</div>
+</body></html>

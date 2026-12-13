@@ -1,0 +1,29 @@
+Size 10, charging 'nfc': ptx 40.8 mW, coil 34.7 mW, shell 0.0 mW, cell 0.3 mW, pmic 0.0 mW, total 76 mW
+  ambient 25 C: cell max 29.1 C, PTX30W 30.1 C, shell 29.3 C, inner face 30.0 C
+  ambient 35 C: cell max 39.1 C, PTX30W 40.1 C, shell 39.3 C, inner face 40.0 C
+  PASS (cell < 45 C, surfaces < 43 C at 35 C ambient)
+Size 10, charging 'dock': ptx 0.0 mW, coil 0.0 mW, shell 0.0 mW, pmic 33.8 mW, cell 0.7 mW, total 34 mW
+  ambient 25 C: cell max 26.8 C, PTX30W 27.5 C, shell 27.3 C, inner face 27.7 C
+  ambient 35 C: cell max 36.8 C, PTX30W 37.5 C, shell 37.3 C, inner face 37.7 C
+  PASS (cell < 45 C, surfaces < 43 C at 35 C ambient)
+Size 10, charging 'both': ptx 40.8 mW, coil 34.7 mW, shell 0.0 mW, pmic 33.8 mW, cell 2.0 mW, total 111 mW
+  ambient 25 C: cell max 31.0 C, PTX30W 32.7 C, shell 31.6 C, inner face 32.5 C
+  ambient 35 C: cell max 41.0 C, PTX30W 42.7 C, shell 41.6 C, inner face 42.5 C
+  PASS (cell < 45 C, surfaces < 43 C at 35 C ambient)
+Worn at 35 C ambient, 5 mW average: inner face 34.2 C. Stalled-motor alert for 2 s (0.45 W motor + 0.2 W LDO): shell peak 37.9 C, inner face peak 35.4 C -> PASS
+Size 13, charging 'nfc': ptx 40.8 mW, coil 32.2 mW, shell 0.0 mW, cell 0.3 mW, pmic 0.0 mW, total 73 mW
+  ambient 25 C: cell max 28.7 C, PTX30W 29.7 C, shell 29.0 C, inner face 29.6 C
+  ambient 35 C: cell max 38.7 C, PTX30W 39.7 C, shell 39.0 C, inner face 39.6 C
+  PASS (cell < 45 C, surfaces < 43 C at 35 C ambient)
+Size 13, charging 'dock': ptx 0.0 mW, coil 0.0 mW, shell 0.0 mW, pmic 33.8 mW, cell 0.7 mW, total 34 mW
+  ambient 25 C: cell max 26.6 C, PTX30W 27.4 C, shell 27.2 C, inner face 27.6 C
+  ambient 35 C: cell max 36.6 C, PTX30W 37.4 C, shell 37.2 C, inner face 37.6 C
+  PASS (cell < 45 C, surfaces < 43 C at 35 C ambient)
+Size 13, charging 'both': ptx 40.8 mW, coil 32.2 mW, shell 0.0 mW, pmic 33.8 mW, cell 2.0 mW, total 109 mW
+  ambient 25 C: cell max 30.4 C, PTX30W 32.1 C, shell 31.1 C, inner face 32.0 C
+  ambient 35 C: cell max 40.4 C, PTX30W 42.1 C, shell 41.1 C, inner face 42.0 C
+  PASS (cell < 45 C, surfaces < 43 C at 35 C ambient)
+Worn at 35 C ambient, 5 mW average: inner face 34.2 C. Stalled-motor alert for 2 s (0.45 W motor + 0.2 W LDO): shell peak 37.8 C, inner face peak 35.4 C -> PASS
+/opt/cqenv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+RING THERMAL PASS

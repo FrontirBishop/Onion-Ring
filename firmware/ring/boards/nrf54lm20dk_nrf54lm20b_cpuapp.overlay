@@ -1,0 +1,103 @@
+/* Ring hardware on the nRF54LM20B, pins as in hardware/ring/README.md.
+ * Built against the DK board definition until a ring board exists. */
+#include <zephyr/dt-bindings/gpio/gpio.h>
+
+/ {
+	zephyr,user {
+		/* MOTOR_ON, ball G7: high switches the motor's 3.0 V regulator U14 on */
+		motor-gpios = <&gpio1 6 GPIO_ACTIVE_HIGH>;
+	};
+};
+
+&pinctrl {
+	i2c21_ring_default: i2c21_ring_default {
+		group1 {
+			psels = <NRF_PSEL(TWIM_SCL, 1, 13)>, <NRF_PSEL(TWIM_SDA, 1, 11)>;
+		};
+	};
+	i2c21_ring_sleep: i2c21_ring_sleep {
+		group1 {
+			psels = <NRF_PSEL(TWIM_SCL, 1, 13)>, <NRF_PSEL(TWIM_SDA, 1, 11)>;
+			low-power-enable;
+		};
+	};
+};
+
+&spi00 {
+	status = "okay";
+	pinctrl-0 = <&spi00_default>;
+	pinctrl-1 = <&spi00_sleep>;
+	pinctrl-names = "default", "sleep";
+	cs-gpios = <&gpio2 0 GPIO_ACTIVE_LOW>, <&gpio2 3 GPIO_ACTIVE_LOW>;
+
+	afe: as7058a@0 {
+		compatible = "ams,as7058a";
+		reg = <0>;
+		spi-max-frequency = <8000000>;
+		int-gpios = <&gpio1 7 GPIO_ACTIVE_HIGH>;
+		sync-gpios = <&gpio1 31 GPIO_ACTIVE_HIGH>;   /* ball G10, P1.31 */
+	};
+};
+
+&i2c21 {
+	status = "okay";
+	pinctrl-0 = <&i2c21_ring_default>;
+	pinctrl-1 = <&i2c21_ring_sleep>;
+	pinctrl-names = "default", "sleep";
+	clock-frequency = <I2C_BITRATE_FAST>;
+
+	accel: lis2dux12@18 {
+		compatible = "st,lis2dux12";
+		reg = <0x18>;
+		range = <1>;
+		odr = <6>;
+		power-mode = <1>;
+		int1-gpios = <&gpio1 3 GPIO_ACTIVE_HIGH>;   /* ball G9, P1.03 */
+	};
+
+	temp_skin: max30208@50 {
+		compatible = "maxim,max30208";
+		reg = <0x50>;
+	};
+
+	temp_shell: max30208@52 {
+		compatible = "maxim,max30208";
+		reg = <0x52>;
+	};
+
+	pmic: pmic@6b {
+		compatible = "nordic,npm1304";
+		reg = <0x6b>;
+
+		regulators {
+			compatible = "nordic,npm1304-regulator";
+			BUCK1 {
+				regulator-min-microvolt = <1800000>;
+				regulator-max-microvolt = <1800000>;
+			};
+		};
+
+		halo: leds {
+			compatible = "nordic,npm1304-led";
+			nordic,led0-mode = "host";
+			nordic,led1-mode = "host";
+			nordic,led2-mode = "host";
+		};
+
+			/* Rev E3 charge settings (sim/e3/power_safety.md). The charger is off after
+			 * reset: no "charging-enable" here, src/power.c switches it on. */
+			charger: charger {
+				compatible = "nordic,npm1304-charger";
+				term-microvolt = <4300000>;
+				term-warm-microvolt = <4100000>;
+				current-microamp = <13500>;
+				vbus-limit-microamp = <100000>;
+				thermistor-ohms = <10000>;
+				thermistor-beta = <3380>;
+				thermistor-cold-millidegrees = <10000>;
+				thermistor-cool-millidegrees = <15000>;
+				thermistor-warm-millidegrees = <40000>;
+				thermistor-hot-millidegrees = <45000>;
+			};
+	};
+};

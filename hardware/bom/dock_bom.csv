@@ -1,0 +1,8 @@
+item,block,part_number,manufacturer,qty,unit_usd_proto,unit_usd_1k,price_basis
+1,NFC charging poller,PTX130W,Renesas,1,4.00,2.50,estimate
+2,Host microcontroller,TBD,TBD,1,1.50,0.80,estimate
+3,USB-C connector and input protection,TBD,TBD,1,1.00,0.50,estimate
+4,Poller coil and PCB,custom,fab,1,5.00,1.50,estimate
+5,Light ring LEDs,TBD,TBD,1,1.00,0.40,estimate
+6,Enclosure,custom,custom,1,8.00,2.00,estimate
+7,Assembly,custom,assembler,1,10.00,1.50,estimate

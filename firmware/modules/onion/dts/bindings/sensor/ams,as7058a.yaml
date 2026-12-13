@@ -1,0 +1,10 @@
+description: ams OSRAM AS7058A PPG/ECG/BioZ/EDA analog front end (SPI)
+compatible: "ams,as7058a"
+include: [spi-device.yaml]
+properties:
+  int-gpios:
+    type: phandle-array
+    description: INT pin (push-pull, polarity set by INT_CFG)
+  sync-gpios:
+    type: phandle-array
+    description: EXTCLK_SYNC pin

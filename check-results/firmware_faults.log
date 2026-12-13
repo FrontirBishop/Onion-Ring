@@ -1,0 +1,25 @@
+=== S1: Bus glitches: accelerometer NAKs 30-40 s, skin sensor NAKs 90-110 s, one 100 ms AFE SPI failure at 70 s
+S1 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 6 expected messages)
+=== S2: Optical front end silent for 3 s (80-83 s): driver must restart it and heart rate must come back
+S2 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 2 expected messages)
+=== S3: Shell temperature sensor dead from boot: ring must boot, report it in GET_INFO, and keep everything else working
+S3 PASS (phone: PASS: 0 check(s) failed, 26 ok checks; ring: all 2 expected messages)
+=== S4: Bluetooth link dropped at 25 kB of a 51 kB firmware update: phone reconnects and resumes from the ring's offset
+S4 PASS (phone: PASS: 0 check(s) failed, 30 ok checks; ring: all 1 expected messages)
+=== S5: One bit flipped in the firmware image during upload: ring must detect it and refuse to install
+S5 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 1 expected messages)
+=== S6: Battery thermistor reads 47.5 C from 20 to 40 s on the dock, then the ring leaves the dock at 60 s
+S6 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 3 expected messages)
+=== S7: Cell at 3.45 V: a haptic alert must be refused (motor start could trip the protector or reset the ring)
+S7 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 1 expected messages)
+=== S8: Battery thermistor open from 20 to 40 s, then the charge-current register reads back wrong from 50 s
+S8 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 2 expected messages)
+=== S9: Cell reads 4.42 V on the dock from 20 s (charger or gauge fault): charging must stop
+S9 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 1 expected messages)
+=== S10: PMIC stops answering from 1.5 s: no battery reading, so the charger stays as is and haptics are refused
+S10 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 2 expected messages)
+=== S11: Off the dock from 15 s, skin sensor reads 44 C from 20 to 70 s (hot spot): warn, try to trip the protector, clear afterwards
+S11 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 4 expected messages)
+=== S12: Phone starts scanning 70 s after the ring boots: ring must be on 2 s advertising with the optics paused by the balanced profile, then connect and restart the optics for the live stream
+S12 PASS (phone: PASS: 0 check(s) failed, 25 ok checks; ring: all 4 expected messages)
+0 scenario(s) failed

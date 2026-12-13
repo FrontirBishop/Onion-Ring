@@ -1,0 +1,17 @@
+{
+ "case": "band32_size11",
+ "geometry": {
+  "r_in": 10.3,
+  "z_feed": -2.6,
+  "phi_ret": 6.15,
+  "z_ret": 2.6,
+  "band_t": 3.2
+ },
+ "Zin": [
+  2.2,
+  43.6
+ ],
+ "eta_rad_dB": -8.0,
+ "best_total_dB": -9.0,
+ "best_values": "C60 1.1 pF shunt, C9 0.4 pF series"
+}

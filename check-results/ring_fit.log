@@ -1,0 +1,38 @@
+size  6 GRP1607030: arc  -7.46 mm  stack +0.237 mm  cell R 9.28  clash 0.0  NO
+size  6 GRP1507025: arc  -2.23 mm  stack +0.337 mm  cell R 9.28  clash -  NO
+size  6 GRP1607027: arc  -3.46 mm  stack +0.237 mm  cell R 9.28  clash -  NO
+size  6 GRP1606024: arc  -0.96 mm  stack +0.317 mm  cell R 9.28  clash 0.0  NO
+size  7 GRP1607030: arc  -4.94 mm  stack +0.237 mm  cell R 9.68  clash 0.0  NO
+size  7 GRP1507025: arc  +0.29 mm  stack +0.337 mm  cell R 9.68  clash -  FITS
+size  7 GRP1607027: arc  -0.94 mm  stack +0.237 mm  cell R 9.68  clash -  NO
+size  7 GRP1606024: arc  +1.56 mm  stack +0.317 mm  cell R 9.68  clash 0.0  FITS
+size  8 GRP1607030: arc  -2.43 mm  stack +0.237 mm  cell R 10.08  clash 0.0  NO
+size  8 GRP1507025: arc  +2.80 mm  stack +0.337 mm  cell R 10.08  clash -  FITS
+size  8 GRP1607027: arc  +1.57 mm  stack +0.237 mm  cell R 10.08  clash -  FITS
+size  8 GRP1606024: arc  +4.07 mm  stack +0.317 mm  cell R 10.08  clash 0.0  FITS
+size  9 GRP1607030: arc  +0.08 mm  stack +0.237 mm  cell R 10.48  clash 0.0  FITS
+size  9 GRP1507025: arc  +5.31 mm  stack +0.337 mm  cell R 10.48  clash -  FITS
+size  9 GRP1607027: arc  +4.08 mm  stack +0.237 mm  cell R 10.48  clash -  FITS
+size  9 GRP1606024: arc  +6.58 mm  stack +0.317 mm  cell R 10.48  clash -  FITS
+/opt/cqenv/lib/python3.12/site-packages/cadquery/utils.py:82: FutureWarning: save will be removed in the next release.
+  warn(f"{f.__name__} will be removed in the next release.", FutureWarning)
+size 10 GRP1607030: arc  +2.91 mm  stack +0.237 mm  cell R 10.93  clash 0.0  FITS
+size 10 GRP1507025: arc  +8.14 mm  stack +0.337 mm  cell R 10.93  clash -  FITS
+size 10 GRP1607027: arc  +6.91 mm  stack +0.237 mm  cell R 10.93  clash -  FITS
+size 10 GRP1606024: arc  +9.41 mm  stack +0.317 mm  cell R 10.93  clash -  FITS
+size 11 GRP1607030: arc  +5.42 mm  stack +0.237 mm  cell R 11.33  clash 0.0  FITS
+size 11 GRP1507025: arc +10.65 mm  stack +0.337 mm  cell R 11.33  clash -  FITS
+size 11 GRP1607027: arc  +9.42 mm  stack +0.237 mm  cell R 11.33  clash -  FITS
+size 11 GRP1606024: arc +11.92 mm  stack +0.317 mm  cell R 11.33  clash -  FITS
+size 12 GRP1607030: arc  +7.94 mm  stack +0.237 mm  cell R 11.73  clash 0.0  FITS
+size 12 GRP1507025: arc +13.17 mm  stack +0.337 mm  cell R 11.73  clash -  FITS
+size 12 GRP1607027: arc +11.94 mm  stack +0.237 mm  cell R 11.73  clash -  FITS
+size 12 GRP1606024: arc +14.44 mm  stack +0.317 mm  cell R 11.73  clash -  FITS
+size 13 GRP1607030: arc +10.45 mm  stack +0.237 mm  cell R 12.13  clash 0.0  FITS
+size 13 GRP1507025: arc +15.68 mm  stack +0.337 mm  cell R 12.13  clash -  FITS
+size 13 GRP1607027: arc +14.45 mm  stack +0.237 mm  cell R 12.13  clash -  FITS
+size 13 GRP1606024: arc +16.95 mm  stack +0.317 mm  cell R 12.13  clash -  FITS
+/opt/cqenv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+best cell per size: {6: None, 7: 'GRP1507025', 8: 'GRP1507025', 9: 'GRP1607030', 10: 'GRP1607030', 11: 'GRP1607030', 12: 'GRP1607030', 13: 'GRP1607030'}
+FIT CHECK PASS

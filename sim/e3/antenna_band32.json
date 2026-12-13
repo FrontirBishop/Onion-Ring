@@ -1,0 +1,26 @@
+[
+ {
+  "case": "band32_size10",
+  "Zin": [
+   3.2,
+   40.3
+  ],
+  "eta_rad_dB": -7.4,
+  "fitted_total_dB": -9.1,
+  "fitted_worst_s11_dB": -3.6,
+  "best_total_dB": -8.0,
+  "best_values": "C60 1.2 pF shunt, C9 0.4 pF series"
+ },
+ {
+  "case": "band32_size13",
+  "Zin": [
+   2.2,
+   51.5
+  ],
+  "eta_rad_dB": -6.4,
+  "fitted_total_dB": -10.4,
+  "fitted_worst_s11_dB": -2.1,
+  "best_total_dB": -7.9,
+  "best_values": "C60 0.9 pF shunt, C9 0.4 pF series"
+ }
+]

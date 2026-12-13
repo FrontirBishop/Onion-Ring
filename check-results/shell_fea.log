@@ -1,0 +1,7 @@
+/opt/cqenv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+size 10 squeeze: 212752 nodes, deflection 54.6 um, Ti 156.7 MPa (contact 157), fill 2.91 MPa, cell 0.646 MPa, drop 473 N -> Ti 741 MPa (contact 740), cell 1 MPa at 155 N  PASS
+size 10 edge: 212752 nodes, deflection 2.0 um, Ti 36.2 MPa (contact 40), fill 1.83 MPa, cell 0.006 MPa  PASS
+size 13 squeeze: 230074 nodes, deflection 69.7 um, Ti 169.4 MPa (contact 169), fill 3.35 MPa, cell 0.701 MPa, drop 434 N -> Ti 736 MPa (contact 735), cell 1 MPa at 143 N  PASS
+size 13 edge: 230074 nodes, deflection 1.9 um, Ti 34.7 MPa (contact 38), fill 1.65 MPa, cell 0.013 MPa  PASS
+FEA SHELL PASS

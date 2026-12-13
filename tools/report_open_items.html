@@ -1,0 +1,12 @@
+<li><b>Four connections still open on rev D</b> (IMU_SDA and IMU_INT1 at the nRF54 G-row, BIOZ1 and LEDA_G_K at the AFE). Every other net is routed and DRC is clean at 50 µm rules. They need a human pass on the CSP escape or one more pad swap; the board is not orderable until they close.</li>
+<li><b>Seven short current necks.</b> Every supply path is now inside its voltage-drop limit (VBAT 22 mV of 30), but seven short 70-100 µm pieces, mostly where the battery and VSYS cross the hinges on In2/In3, carry more than the IPC-2221 10 °C current for a long track. They carry the motor current for under a second at a time; widen them by hand in the review.</li>
+<li><b>Optics on the bent board (product decision).</b> Solder under the optical parts yields 3-6 % at assembly. Options: 19 mAh cell plus a 100-150 µm stiffener, or move the optics to a flat island (see Mechanical).</li>
+<li><b>Fab quote and DFM.</b> PCBWay's quote needs a login, so it was not run. Four items sit at the edge of their published tables (six-layer all-polyimide build, 50 µm on inner layers, copper-filled via-in-pad, 3 mil laser vias); the order comments in <code>FAB_NOTES.md</code> ask for an engineering review.</li>
+<li><b>TVS land pattern.</b> PESD5V0H1BSF and PESD15VV1BSF are chosen and simulated with snap-back models, but D32-D34 and D54 still sit on a generic 0201 pattern instead of Nexperia's SOD962-2.</li>
+<li><b>Human layout review</b> of the rev D board before paying, in particular the nRF54 CSP escape.</li>
+<li><b>nPM1304 VBUS rating.</b> The 22 V tolerance and 5.5 V OVP come from the nPM1300 spec and Nordic's forum; confirm in the nPM1304 datasheet.</li>
+<li><b>Watchdog.</b> BabbleSim has no watchdog model for the nRF54, so a firmware hang is not tested. Enable the WDT and test it on the first board.</li>
+<li><b>Soft-short residual risk (FMEA P3).</b> A 15-25 ohm short sits under the protector's threshold and is ended by the PMIC limiter and under-voltage cut-off within minutes. Option: a fuel-gauge alarm in firmware.</li>
+<li><b>Cell numbers.</b> Internal resistance (1.5 ohm new, 4 ohm aged) and the 3C pulse rating are assumptions until Grepow quotes the GRP1607030.</li>
+<li><b>Motion heart rate in firmware.</b> The learned peak picker is exported to C (15 kB) but not yet in the firmware loop; squats are still 19.5 bpm off on average.</li>
+<li><b>Antenna with the finger and on the charger</b> is not simulated yet.</li>

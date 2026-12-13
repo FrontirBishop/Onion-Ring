@@ -1,0 +1,3 @@
+size 12 real path + board + cell                     L   250 nH  R 1.223  Q 17.4  k 0.124  eta 61%  C22 510 pF -> 13.69 to 14.13 MHz
+size 13 real path + board + cell                     L   260 nH  R 1.292  Q 17.2  k 0.110  eta 60%  C22 470 pF -> 13.96 to 14.41 MHz
+size 13 real path + board + cell, 8.9 mm dock post   L   260 nH  R 1.292  Q 17.2  k 0.151  eta 62%  C22 470 pF -> 13.96 to 14.41 MHz

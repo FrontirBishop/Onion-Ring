@@ -1,0 +1,1168 @@
+{
+ "rows": [
+  {
+   "place": "cell tab zone",
+   "fault_W": 0.5,
+   "E4_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "E4_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.9,
+    "first_trip_s": null,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "cell tab zone",
+   "fault_W": 1.0,
+   "E4_55": {
+    "inner_peak_C": 53.3,
+    "cell_peak_C": 54.0,
+    "first_trip_s": 42.0,
+    "s_over_51": 222
+   },
+   "E4_50": {
+    "inner_peak_C": 49.2,
+    "cell_peak_C": 49.0,
+    "first_trip_s": 16.0,
+    "s_over_51": 0
+   },
+   "ISL_55": {
+    "inner_peak_C": 53.3,
+    "cell_peak_C": 54.0,
+    "first_trip_s": 42.0,
+    "s_over_51": 222
+   },
+   "ISL_50": {
+    "inner_peak_C": 49.2,
+    "cell_peak_C": 49.0,
+    "first_trip_s": 16.0,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 53.3,
+    "cell_peak_C": 54.0,
+    "first_trip_s": 42.0,
+    "s_over_51": 222
+   },
+   "CELL_50": {
+    "inner_peak_C": 49.2,
+    "cell_peak_C": 49.0,
+    "first_trip_s": 16.0,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 53.3,
+    "cell_peak_C": 54.0,
+    "first_trip_s": 42.0,
+    "s_over_51": 222
+   },
+   "ALL_50": {
+    "inner_peak_C": 49.2,
+    "cell_peak_C": 49.0,
+    "first_trip_s": 16.0,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 53.3,
+    "cell_peak_C": 54.0,
+    "first_trip_s": 42.0,
+    "s_over_51": 222
+   },
+   "ALL6_50": {
+    "inner_peak_C": 49.2,
+    "cell_peak_C": 49.0,
+    "first_trip_s": 16.0,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "cell tab zone",
+   "fault_W": 1.5,
+   "E4_55": {
+    "inner_peak_C": 53.1,
+    "cell_peak_C": 53.1,
+    "first_trip_s": 9.0,
+    "s_over_51": 7
+   },
+   "E4_50": {
+    "inner_peak_C": 48.3,
+    "cell_peak_C": 48.2,
+    "first_trip_s": 4.5,
+    "s_over_51": 0
+   },
+   "ISL_55": {
+    "inner_peak_C": 53.1,
+    "cell_peak_C": 53.1,
+    "first_trip_s": 9.0,
+    "s_over_51": 7
+   },
+   "ISL_50": {
+    "inner_peak_C": 48.3,
+    "cell_peak_C": 48.2,
+    "first_trip_s": 4.5,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 53.1,
+    "cell_peak_C": 53.1,
+    "first_trip_s": 9.0,
+    "s_over_51": 7
+   },
+   "CELL_50": {
+    "inner_peak_C": 48.3,
+    "cell_peak_C": 48.2,
+    "first_trip_s": 4.5,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 53.1,
+    "cell_peak_C": 53.1,
+    "first_trip_s": 9.0,
+    "s_over_51": 7
+   },
+   "ALL_50": {
+    "inner_peak_C": 48.3,
+    "cell_peak_C": 48.2,
+    "first_trip_s": 4.5,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 53.1,
+    "cell_peak_C": 53.1,
+    "first_trip_s": 9.0,
+    "s_over_51": 7
+   },
+   "ALL6_50": {
+    "inner_peak_C": 48.3,
+    "cell_peak_C": 48.2,
+    "first_trip_s": 4.5,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "charger and protector island",
+   "fault_W": 0.5,
+   "E4_55": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "E4_50": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_55": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_50": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_50": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_50": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_50": {
+    "inner_peak_C": 46.9,
+    "cell_peak_C": 41.5,
+    "first_trip_s": null,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "charger and protector island",
+   "fault_W": 1.0,
+   "E4_55": {
+    "inner_peak_C": 59.6,
+    "cell_peak_C": 48.8,
+    "first_trip_s": null,
+    "s_over_51": 358
+   },
+   "E4_50": {
+    "inner_peak_C": 59.6,
+    "cell_peak_C": 48.8,
+    "first_trip_s": null,
+    "s_over_51": 358
+   },
+   "ISL_55": {
+    "inner_peak_C": 58.8,
+    "cell_peak_C": 47.9,
+    "first_trip_s": 116.5,
+    "s_over_51": 359
+   },
+   "ISL_50": {
+    "inner_peak_C": 54.7,
+    "cell_peak_C": 43.8,
+    "first_trip_s": 34.5,
+    "s_over_51": 251
+   },
+   "CELL_55": {
+    "inner_peak_C": 59.6,
+    "cell_peak_C": 48.8,
+    "first_trip_s": null,
+    "s_over_51": 358
+   },
+   "CELL_50": {
+    "inner_peak_C": 59.6,
+    "cell_peak_C": 48.8,
+    "first_trip_s": null,
+    "s_over_51": 358
+   },
+   "ALL_55": {
+    "inner_peak_C": 58.8,
+    "cell_peak_C": 47.9,
+    "first_trip_s": 116.5,
+    "s_over_51": 359
+   },
+   "ALL_50": {
+    "inner_peak_C": 54.7,
+    "cell_peak_C": 43.8,
+    "first_trip_s": 34.5,
+    "s_over_51": 251
+   },
+   "ALL6_55": {
+    "inner_peak_C": 52.6,
+    "cell_peak_C": 43.2,
+    "first_trip_s": 21.5,
+    "s_over_51": 118
+   },
+   "ALL6_50": {
+    "inner_peak_C": 48.1,
+    "cell_peak_C": 40.4,
+    "first_trip_s": 8.5,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "charger and protector island",
+   "fault_W": 1.5,
+   "E4_55": {
+    "inner_peak_C": 71.2,
+    "cell_peak_C": 54.6,
+    "first_trip_s": 119.0,
+    "s_over_51": 264
+   },
+   "E4_50": {
+    "inner_peak_C": 66.9,
+    "cell_peak_C": 49.5,
+    "first_trip_s": 46.5,
+    "s_over_51": 268
+   },
+   "ISL_55": {
+    "inner_peak_C": 61.5,
+    "cell_peak_C": 46.4,
+    "first_trip_s": 20.5,
+    "s_over_51": 300
+   },
+   "ISL_50": {
+    "inner_peak_C": 57.1,
+    "cell_peak_C": 42.9,
+    "first_trip_s": 11.0,
+    "s_over_51": 190
+   },
+   "CELL_55": {
+    "inner_peak_C": 71.2,
+    "cell_peak_C": 54.6,
+    "first_trip_s": 119.0,
+    "s_over_51": 264
+   },
+   "CELL_50": {
+    "inner_peak_C": 66.9,
+    "cell_peak_C": 49.5,
+    "first_trip_s": 46.5,
+    "s_over_51": 268
+   },
+   "ALL_55": {
+    "inner_peak_C": 61.5,
+    "cell_peak_C": 46.4,
+    "first_trip_s": 20.5,
+    "s_over_51": 300
+   },
+   "ALL_50": {
+    "inner_peak_C": 57.1,
+    "cell_peak_C": 42.9,
+    "first_trip_s": 11.0,
+    "s_over_51": 190
+   },
+   "ALL6_55": {
+    "inner_peak_C": 51.5,
+    "cell_peak_C": 42.4,
+    "first_trip_s": 5.5,
+    "s_over_51": 0
+   },
+   "ALL6_50": {
+    "inner_peak_C": 46.2,
+    "cell_peak_C": 39.9,
+    "first_trip_s": 3.0,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "PMIC island",
+   "fault_W": 0.5,
+   "E4_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "E4_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 39.6,
+    "first_trip_s": null,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "PMIC island",
+   "fault_W": 1.0,
+   "E4_55": {
+    "inner_peak_C": 60.5,
+    "cell_peak_C": 44.9,
+    "first_trip_s": null,
+    "s_over_51": 360
+   },
+   "E4_50": {
+    "inner_peak_C": 60.5,
+    "cell_peak_C": 44.9,
+    "first_trip_s": null,
+    "s_over_51": 360
+   },
+   "ISL_55": {
+    "inner_peak_C": 52.4,
+    "cell_peak_C": 40.3,
+    "first_trip_s": 18.0,
+    "s_over_51": 68
+   },
+   "ISL_50": {
+    "inner_peak_C": 47.9,
+    "cell_peak_C": 38.3,
+    "first_trip_s": 7.5,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 60.5,
+    "cell_peak_C": 44.9,
+    "first_trip_s": null,
+    "s_over_51": 360
+   },
+   "CELL_50": {
+    "inner_peak_C": 60.5,
+    "cell_peak_C": 44.9,
+    "first_trip_s": null,
+    "s_over_51": 360
+   },
+   "ALL_55": {
+    "inner_peak_C": 52.4,
+    "cell_peak_C": 40.3,
+    "first_trip_s": 18.0,
+    "s_over_51": 68
+   },
+   "ALL_50": {
+    "inner_peak_C": 47.9,
+    "cell_peak_C": 38.3,
+    "first_trip_s": 7.5,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 52.4,
+    "cell_peak_C": 40.3,
+    "first_trip_s": 18.0,
+    "s_over_51": 68
+   },
+   "ALL6_50": {
+    "inner_peak_C": 47.9,
+    "cell_peak_C": 38.3,
+    "first_trip_s": 7.5,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "PMIC island",
+   "fault_W": 1.5,
+   "E4_55": {
+    "inner_peak_C": 73.7,
+    "cell_peak_C": 50.2,
+    "first_trip_s": null,
+    "s_over_51": 252
+   },
+   "E4_50": {
+    "inner_peak_C": 73.7,
+    "cell_peak_C": 50.2,
+    "first_trip_s": null,
+    "s_over_51": 252
+   },
+   "ISL_55": {
+    "inner_peak_C": 51.3,
+    "cell_peak_C": 40.0,
+    "first_trip_s": 5.0,
+    "s_over_51": 0
+   },
+   "ISL_50": {
+    "inner_peak_C": 45.8,
+    "cell_peak_C": 38.2,
+    "first_trip_s": 2.5,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 73.7,
+    "cell_peak_C": 50.2,
+    "first_trip_s": null,
+    "s_over_51": 252
+   },
+   "CELL_50": {
+    "inner_peak_C": 73.7,
+    "cell_peak_C": 50.2,
+    "first_trip_s": null,
+    "s_over_51": 252
+   },
+   "ALL_55": {
+    "inner_peak_C": 51.3,
+    "cell_peak_C": 40.0,
+    "first_trip_s": 5.0,
+    "s_over_51": 0
+   },
+   "ALL_50": {
+    "inner_peak_C": 45.8,
+    "cell_peak_C": 38.2,
+    "first_trip_s": 2.5,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 51.3,
+    "cell_peak_C": 40.0,
+    "first_trip_s": 5.0,
+    "s_over_51": 0
+   },
+   "ALL6_50": {
+    "inner_peak_C": 45.8,
+    "cell_peak_C": 38.2,
+    "first_trip_s": 2.5,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "SoC island",
+   "fault_W": 0.5,
+   "E4_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "E4_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_50": {
+    "inner_peak_C": 47.4,
+    "cell_peak_C": 38.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "SoC island",
+   "fault_W": 1.0,
+   "E4_55": {
+    "inner_peak_C": 60.6,
+    "cell_peak_C": 42.1,
+    "first_trip_s": null,
+    "s_over_51": 360
+   },
+   "E4_50": {
+    "inner_peak_C": 60.6,
+    "cell_peak_C": 42.1,
+    "first_trip_s": null,
+    "s_over_51": 360
+   },
+   "ISL_55": {
+    "inner_peak_C": 52.5,
+    "cell_peak_C": 38.7,
+    "first_trip_s": 19.0,
+    "s_over_51": 112
+   },
+   "ISL_50": {
+    "inner_peak_C": 48.1,
+    "cell_peak_C": 37.2,
+    "first_trip_s": 8.0,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 60.6,
+    "cell_peak_C": 42.1,
+    "first_trip_s": null,
+    "s_over_51": 360
+   },
+   "CELL_50": {
+    "inner_peak_C": 60.6,
+    "cell_peak_C": 42.1,
+    "first_trip_s": null,
+    "s_over_51": 360
+   },
+   "ALL_55": {
+    "inner_peak_C": 52.5,
+    "cell_peak_C": 38.7,
+    "first_trip_s": 19.0,
+    "s_over_51": 112
+   },
+   "ALL_50": {
+    "inner_peak_C": 48.1,
+    "cell_peak_C": 37.2,
+    "first_trip_s": 8.0,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 52.5,
+    "cell_peak_C": 38.7,
+    "first_trip_s": 19.0,
+    "s_over_51": 112
+   },
+   "ALL6_50": {
+    "inner_peak_C": 48.1,
+    "cell_peak_C": 37.2,
+    "first_trip_s": 8.0,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "SoC island",
+   "fault_W": 1.5,
+   "E4_55": {
+    "inner_peak_C": 73.8,
+    "cell_peak_C": 45.9,
+    "first_trip_s": null,
+    "s_over_51": 252
+   },
+   "E4_50": {
+    "inner_peak_C": 73.8,
+    "cell_peak_C": 45.9,
+    "first_trip_s": null,
+    "s_over_51": 252
+   },
+   "ISL_55": {
+    "inner_peak_C": 51.0,
+    "cell_peak_C": 38.3,
+    "first_trip_s": 5.0,
+    "s_over_51": 0
+   },
+   "ISL_50": {
+    "inner_peak_C": 45.6,
+    "cell_peak_C": 37.1,
+    "first_trip_s": 2.5,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 73.8,
+    "cell_peak_C": 45.9,
+    "first_trip_s": null,
+    "s_over_51": 252
+   },
+   "CELL_50": {
+    "inner_peak_C": 73.8,
+    "cell_peak_C": 45.9,
+    "first_trip_s": null,
+    "s_over_51": 252
+   },
+   "ALL_55": {
+    "inner_peak_C": 51.0,
+    "cell_peak_C": 38.3,
+    "first_trip_s": 5.0,
+    "s_over_51": 0
+   },
+   "ALL_50": {
+    "inner_peak_C": 45.6,
+    "cell_peak_C": 37.1,
+    "first_trip_s": 2.5,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 51.0,
+    "cell_peak_C": 38.3,
+    "first_trip_s": 5.0,
+    "s_over_51": 0
+   },
+   "ALL6_50": {
+    "inner_peak_C": 45.6,
+    "cell_peak_C": 37.1,
+    "first_trip_s": 2.5,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "board under the middle of the cell",
+   "fault_W": 0.5,
+   "E4_55": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "E4_50": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_55": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_50": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_50": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_50": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_50": {
+    "inner_peak_C": 45.7,
+    "cell_peak_C": 46.1,
+    "first_trip_s": null,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "board under the middle of the cell",
+   "fault_W": 1.0,
+   "E4_55": {
+    "inner_peak_C": 57.1,
+    "cell_peak_C": 58.0,
+    "first_trip_s": null,
+    "s_over_51": 340
+   },
+   "E4_50": {
+    "inner_peak_C": 57.1,
+    "cell_peak_C": 58.0,
+    "first_trip_s": null,
+    "s_over_51": 340
+   },
+   "ISL_55": {
+    "inner_peak_C": 57.1,
+    "cell_peak_C": 58.0,
+    "first_trip_s": null,
+    "s_over_51": 340
+   },
+   "ISL_50": {
+    "inner_peak_C": 57.1,
+    "cell_peak_C": 58.0,
+    "first_trip_s": null,
+    "s_over_51": 340
+   },
+   "CELL_55": {
+    "inner_peak_C": 53.3,
+    "cell_peak_C": 53.0,
+    "first_trip_s": 51.0,
+    "s_over_51": 236
+   },
+   "CELL_50": {
+    "inner_peak_C": 49.2,
+    "cell_peak_C": 48.1,
+    "first_trip_s": 21.0,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 53.3,
+    "cell_peak_C": 53.0,
+    "first_trip_s": 51.0,
+    "s_over_51": 236
+   },
+   "ALL_50": {
+    "inner_peak_C": 49.2,
+    "cell_peak_C": 48.1,
+    "first_trip_s": 21.0,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 53.3,
+    "cell_peak_C": 53.0,
+    "first_trip_s": 51.0,
+    "s_over_51": 236
+   },
+   "ALL6_50": {
+    "inner_peak_C": 49.2,
+    "cell_peak_C": 48.1,
+    "first_trip_s": 21.0,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "board under the middle of the cell",
+   "fault_W": 1.5,
+   "E4_55": {
+    "inner_peak_C": 68.5,
+    "cell_peak_C": 69.7,
+    "first_trip_s": null,
+    "s_over_51": 248
+   },
+   "E4_50": {
+    "inner_peak_C": 68.0,
+    "cell_peak_C": 69.0,
+    "first_trip_s": 154.5,
+    "s_over_51": 252
+   },
+   "ISL_55": {
+    "inner_peak_C": 68.5,
+    "cell_peak_C": 69.7,
+    "first_trip_s": null,
+    "s_over_51": 248
+   },
+   "ISL_50": {
+    "inner_peak_C": 68.0,
+    "cell_peak_C": 69.0,
+    "first_trip_s": 154.5,
+    "s_over_51": 252
+   },
+   "CELL_55": {
+    "inner_peak_C": 53.1,
+    "cell_peak_C": 51.8,
+    "first_trip_s": 11.5,
+    "s_over_51": 8
+   },
+   "CELL_50": {
+    "inner_peak_C": 48.3,
+    "cell_peak_C": 47.3,
+    "first_trip_s": 5.0,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 53.1,
+    "cell_peak_C": 51.8,
+    "first_trip_s": 11.5,
+    "s_over_51": 8
+   },
+   "ALL_50": {
+    "inner_peak_C": 48.3,
+    "cell_peak_C": 47.3,
+    "first_trip_s": 5.0,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 53.1,
+    "cell_peak_C": 51.8,
+    "first_trip_s": 11.5,
+    "s_over_51": 8
+   },
+   "ALL6_50": {
+    "inner_peak_C": 48.3,
+    "cell_peak_C": 47.3,
+    "first_trip_s": 5.0,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "motor end",
+   "fault_W": 0.5,
+   "E4_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "E4_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ISL_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "CELL_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   },
+   "ALL6_50": {
+    "inner_peak_C": 45.9,
+    "cell_peak_C": 46.7,
+    "first_trip_s": null,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "motor end",
+   "fault_W": 1.0,
+   "E4_55": {
+    "inner_peak_C": 57.5,
+    "cell_peak_C": 59.2,
+    "first_trip_s": null,
+    "s_over_51": 348
+   },
+   "E4_50": {
+    "inner_peak_C": 57.5,
+    "cell_peak_C": 59.2,
+    "first_trip_s": null,
+    "s_over_51": 348
+   },
+   "ISL_55": {
+    "inner_peak_C": 57.5,
+    "cell_peak_C": 59.2,
+    "first_trip_s": null,
+    "s_over_51": 348
+   },
+   "ISL_50": {
+    "inner_peak_C": 57.5,
+    "cell_peak_C": 59.2,
+    "first_trip_s": null,
+    "s_over_51": 348
+   },
+   "CELL_55": {
+    "inner_peak_C": 54.3,
+    "cell_peak_C": 55.0,
+    "first_trip_s": 54.5,
+    "s_over_51": 288
+   },
+   "CELL_50": {
+    "inner_peak_C": 50.3,
+    "cell_peak_C": 49.9,
+    "first_trip_s": 20.5,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 54.3,
+    "cell_peak_C": 55.0,
+    "first_trip_s": 54.5,
+    "s_over_51": 288
+   },
+   "ALL_50": {
+    "inner_peak_C": 50.3,
+    "cell_peak_C": 49.9,
+    "first_trip_s": 20.5,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 54.3,
+    "cell_peak_C": 55.0,
+    "first_trip_s": 54.5,
+    "s_over_51": 288
+   },
+   "ALL6_50": {
+    "inner_peak_C": 50.3,
+    "cell_peak_C": 49.9,
+    "first_trip_s": 20.5,
+    "s_over_51": 0
+   }
+  },
+  {
+   "place": "motor end",
+   "fault_W": 1.5,
+   "E4_55": {
+    "inner_peak_C": 69.1,
+    "cell_peak_C": 71.5,
+    "first_trip_s": null,
+    "s_over_51": 248
+   },
+   "E4_50": {
+    "inner_peak_C": 69.1,
+    "cell_peak_C": 71.5,
+    "first_trip_s": null,
+    "s_over_51": 248
+   },
+   "ISL_55": {
+    "inner_peak_C": 69.1,
+    "cell_peak_C": 71.5,
+    "first_trip_s": null,
+    "s_over_51": 248
+   },
+   "ISL_50": {
+    "inner_peak_C": 69.1,
+    "cell_peak_C": 71.5,
+    "first_trip_s": null,
+    "s_over_51": 248
+   },
+   "CELL_55": {
+    "inner_peak_C": 54.7,
+    "cell_peak_C": 54.0,
+    "first_trip_s": 11.5,
+    "s_over_51": 128
+   },
+   "CELL_50": {
+    "inner_peak_C": 49.8,
+    "cell_peak_C": 49.3,
+    "first_trip_s": 5.5,
+    "s_over_51": 0
+   },
+   "ALL_55": {
+    "inner_peak_C": 54.7,
+    "cell_peak_C": 54.0,
+    "first_trip_s": 11.5,
+    "s_over_51": 128
+   },
+   "ALL_50": {
+    "inner_peak_C": 49.8,
+    "cell_peak_C": 49.3,
+    "first_trip_s": 5.5,
+    "s_over_51": 0
+   },
+   "ALL6_55": {
+    "inner_peak_C": 54.7,
+    "cell_peak_C": 54.0,
+    "first_trip_s": 11.5,
+    "s_over_51": 128
+   },
+   "ALL6_50": {
+    "inner_peak_C": 49.8,
+    "cell_peak_C": 49.3,
+    "first_trip_s": 5.5,
+    "s_over_51": 0
+   }
+  }
+ ],
+ "worst_inner_peak_C": {
+  "E4_55": 73.8,
+  "E4_50": 73.8,
+  "ISL_55": 69.1,
+  "ISL_50": 69.1,
+  "CELL_55": 73.8,
+  "CELL_50": 73.8,
+  "ALL_55": 61.5,
+  "ALL_50": 57.1,
+  "ALL6_55": 54.7,
+  "ALL6_50": 50.3
+ }
+}

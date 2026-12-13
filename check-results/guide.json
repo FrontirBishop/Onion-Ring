@@ -1,0 +1,298 @@
+[
+ {
+  "id": "D1",
+  "rule": "Each decoupling cap, switcher inductor, crystal and RF match part at the pin it serves",
+  "status": "PASS",
+  "measured": "0 of 52 too far",
+  "limit": "HF caps: 0.6 mm past the IC body edge, or 1.0 mm from the pin underneath; bulk/L/crystal 2.0 mm",
+  "detail": ""
+ },
+ {
+  "id": "D2",
+  "rule": "Smallest cap closest to the pin, bulk next",
+  "status": "PASS",
+  "measured": "0 inverted",
+  "limit": "0",
+  "detail": ""
+ },
+ {
+  "id": "D4",
+  "rule": "Every decoupling cap has its own GND via at its GND pad (smallest loop)",
+  "status": "PASS",
+  "measured": "0 without, 0 shared",
+  "limit": "via within 0.3 mm, not shared",
+  "detail": ""
+ },
+ {
+  "id": "D7",
+  "rule": "Switch node PMIC_SW1 copper as small as possible",
+  "status": "PASS",
+  "measured": "0.05 mm2",
+  "limit": "<= 0.5 mm2",
+  "detail": ""
+ },
+ {
+  "id": "D7",
+  "rule": "Switch node SOC_DCC copper as small as possible",
+  "status": "PASS",
+  "measured": "0.11 mm2",
+  "limit": "<= 0.5 mm2",
+  "detail": ""
+ },
+ {
+  "id": "D8",
+  "rule": "No foreign track over or under the switch node on the adjacent layer",
+  "status": "PASS",
+  "measured": "0",
+  "limit": "0",
+  "detail": ""
+ },
+ {
+  "id": "D11",
+  "rule": "VSYS bulk per Nordic review",
+  "status": "PASS",
+  "measured": "40 uF",
+  "limit": ">= 20 uF",
+  "detail": ""
+ },
+ {
+  "id": "G2",
+  "rule": "No signal track over a gap, split or slot in its reference plane",
+  "status": "PASS",
+  "measured": "0.05 mm over voids",
+  "limit": "0 mm",
+  "detail": "MOTOR_3V0 0.05 mm"
+ },
+ {
+  "id": "G4",
+  "rule": "Return path beside every signal via that changes reference plane",
+  "status": "PASS",
+  "measured": "0 of 177 without",
+  "limit": "GND via <= 0.5 mm or GND-plane decap <= 2 mm",
+  "detail": ""
+ },
+ {
+  "id": "G6",
+  "rule": "Signal tracks on the GND plane only where unavoidable (hinges)",
+  "status": "PASS",
+  "measured": "6.8 mm on islands, 0 pieces > 2 mm",
+  "limit": "no piece > 2 mm on islands",
+  "detail": ""
+ },
+ {
+  "id": "G10",
+  "rule": "Ground balls and pads go straight to the plane",
+  "status": "PASS",
+  "measured": "0 without a via within 0.35 mm",
+  "limit": "0",
+  "detail": ""
+ },
+ {
+  "id": "S1",
+  "rule": "Crystal XC1/XC2 traces short and symmetric",
+  "status": "PASS",
+  "measured": "0.82 / 0.85 mm",
+  "limit": "each <= 1.5 mm, within 20 %",
+  "detail": ""
+ },
+ {
+  "id": "S1",
+  "rule": "Crystal XL1/XL2 traces short and symmetric",
+  "status": "PASS",
+  "measured": "0.98 / 1.09 mm",
+  "limit": "each <= 1.5 mm, within 20 %",
+  "detail": ""
+ },
+ {
+  "id": "S2",
+  "rule": "Nothing routed beside the crystal traces or under the crystal",
+  "status": "PASS",
+  "measured": "0",
+  "limit": "0 within 2W, 0 under the body",
+  "detail": ""
+ },
+ {
+  "id": "S3",
+  "rule": "Clocks never run parallel to analog or crystal lines",
+  "status": "PASS",
+  "measured": "0",
+  "limit": "<= 1 mm at < 3W",
+  "detail": ""
+ },
+ {
+  "id": "S4",
+  "rule": "3W spacing between a clock and any other net",
+  "status": "PASS",
+  "measured": "0 runs > 0.5 mm",
+  "limit": "3W (100 um gap)",
+  "detail": ""
+ },
+ {
+  "id": "S7",
+  "rule": "No acute track corners (acid traps)",
+  "status": "PASS",
+  "measured": "0",
+  "limit": "0 corners < 90 deg",
+  "detail": ""
+ },
+ {
+  "id": "S8",
+  "rule": "Few vias on crystal and clock lines",
+  "status": "PASS",
+  "measured": "AFE_SYNC 7; I2C_SCL 19; IMU_SCL 6; MOTOR_ON 4; SPI_SCK 8; XC1 1; XC2 1; XL1 1; XL2 1",
+  "limit": "crystal <= 2 incl. via-in-pad; clock <= 4 + 2 per hinge",
+  "detail": ""
+ },
+ {
+  "id": "S5",
+  "rule": "SPI lines of one bus matched in delay",
+  "status": "PASS",
+  "measured": "26.2 / 26.8 / 26.2 mm, skew 4 ps",
+  "limit": "<= 625 ps (1 % of half bit at 8 MHz)",
+  "detail": ""
+ },
+ {
+  "id": "R3",
+  "rule": "GND via fence along the RF feed",
+  "status": "PASS",
+  "measured": "0.0 mm without a GND via within 0.6 mm",
+  "limit": "0",
+  "detail": ""
+ },
+ {
+  "id": "R4",
+  "rule": "No other signal beside or under the RF feed",
+  "status": "PASS",
+  "measured": "0",
+  "limit": "0 within 0.2 mm / under",
+  "detail": ""
+ },
+ {
+  "id": "A1",
+  "rule": "Photodiode cathode traces short (crosstalk itself: si_check)",
+  "status": "PASS",
+  "measured": "1.0 / 3.8 / 8.4 mm",
+  "limit": "<= 10 mm (PD3 sits one island away)",
+  "detail": ""
+ },
+ {
+  "id": "A3",
+  "rule": "No digital or switching net crosses an analog trace on the adjacent layer",
+  "status": "PASS",
+  "measured": "0",
+  "limit": "0",
+  "detail": ""
+ },
+ {
+  "id": "A4",
+  "rule": "ECG inputs as a matched pair (series resistors to AFE)",
+  "status": "PASS",
+  "measured": "4.6 / 4.3 mm",
+  "limit": "within 10 %",
+  "detail": ""
+ },
+ {
+  "id": "A5",
+  "rule": "Electrode TVS where the electrode line enters the board",
+  "status": "PASS",
+  "measured": "0 far",
+  "limit": "<= 1.5 mm",
+  "detail": ""
+ },
+ {
+  "id": "N2",
+  "rule": "PTX30W antenna traces short",
+  "status": "PASS",
+  "measured": "RF1 1.9, RF2 1.8 mm",
+  "limit": "<= 3 mm",
+  "detail": ""
+ },
+ {
+  "id": "N3",
+  "rule": "NFC antenna pair symmetric (RF1+coil A vs RF2+coil B)",
+  "status": "PASS",
+  "measured": "12.4 / 11.2 mm",
+  "limit": "within 10 %",
+  "detail": ""
+ },
+ {
+  "id": "F2",
+  "rule": "Hinge conductors perpendicular to the bend (along the strip)",
+  "status": "PASS",
+  "measured": "0",
+  "limit": "within 10 deg",
+  "detail": ""
+ },
+ {
+  "id": "F3",
+  "rule": "No corner inside a hinge",
+  "status": "PASS",
+  "measured": "0",
+  "limit": "0",
+  "detail": ""
+ },
+ {
+  "id": "F4",
+  "rule": "In2 and In3 hinge tracks staggered, not stacked",
+  "status": "PASS",
+  "measured": "0 stacked pairs",
+  "limit": "0",
+  "detail": ""
+ },
+ {
+  "id": "F6",
+  "rule": "Planes in the hinges hatched, not solid",
+  "status": "PASS",
+  "measured": "0 solid",
+  "limit": "0",
+  "detail": ""
+ },
+ {
+  "id": "F11",
+  "rule": "Every silicon part 2 mm or longer on an island is underfilled (listed in the fab notes)",
+  "status": "PASS",
+  "measured": "8 underfilled, 0 not in FAB_NOTES",
+  "limit": "all listed",
+  "detail": ""
+ },
+ {
+  "id": "T4",
+  "rule": "Heat sources >= 2 mm from the skin temperature sensor",
+  "status": "PASS",
+  "measured": "U11 3.1, U12 6.7, L10 3.0 mm",
+  "limit": ">= 2 mm",
+  "detail": ""
+ },
+ {
+  "id": "E1",
+  "rule": "Every TVS has a GND via at its ground pad",
+  "status": "PASS",
+  "measured": "0 without",
+  "limit": "via within 0.25 mm",
+  "detail": ""
+ },
+ {
+  "id": "V6",
+  "rule": "No unfilled via in a small passive's pad",
+  "status": "PASS",
+  "measured": "0",
+  "limit": "0",
+  "detail": ""
+ },
+ {
+  "id": "V8",
+  "rule": "Teardrops on pad and via joints (flex)",
+  "status": "PASS",
+  "measured": "1036 teardrop areas",
+  "limit": "> 0, on every flex-layer joint",
+  "detail": ""
+ },
+ {
+  "id": "M4",
+  "rule": "Fiducials for assembly",
+  "status": "PASS",
+  "measured": "4",
+  "limit": ">= 2 per side",
+  "detail": ""
+ }
+]

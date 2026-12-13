@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onion Ring</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="logo" aria-hidden="true"></span>Onion Ring</div>
+  <div class="conn" id="conn" data-state="off"><span class="dot"></span><span id="connText">Not connected</span></div>
+  <div class="battery" id="battery" hidden></div>
+</header>
+
+<main>
+  <section class="connect card" id="connectCard">
+    <h1>Your ring, live.</h1>
+    <p class="muted">Connect over Bluetooth from Chrome or Edge. No account, no cloud: data stays in this browser.</p>
+    <div class="row">
+      <button id="btnConnect" class="primary">Connect ring</button>
+      <button id="btnSim" class="ghost">Try the simulated ring</button>
+    </div>
+    <p class="muted small" id="simHint">The simulated ring runs the ring firmware's own heart-rate code on synthetic signals: <code>python3 -m sim.ring.ws_ring</code></p>
+    <p class="error" id="connectError" role="alert"></p>
+  </section>
+
+  <section class="dash" id="dash" hidden>
+    <div class="card hero">
+      <div class="ring-viz" id="ringViz" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><circle class="halo" cx="100" cy="100" r="78"/><circle class="band" cx="100" cy="100" r="78"/><circle class="pulse" id="pulse" cx="100" cy="100" r="78"/></svg>
+      </div>
+      <div class="hr-readout">
+        <div class="hr-num"><span id="hr">--</span><span class="unit">bpm</span></div>
+        <div class="hr-meta"><span id="quality" class="chip">waiting for first estimate</span><span id="moving" class="chip" hidden>moving</span></div>
+      </div>
+      <div class="live-chart">
+        <div class="chart-title">Heart rate, live <span class="muted small" id="liveRange"></span></div>
+        <canvas id="liveChart" height="140" role="img" aria-label="Live heart rate chart"></canvas>
+        <div class="tip" id="liveTip" hidden></div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Battery profile</h2>
+        <div class="seg" id="profile" role="radiogroup">
+          <button role="radio" data-p="0">Every beat</button>
+          <button role="radio" data-p="1">Balanced</button>
+          <button role="radio" data-p="2">Endurance</button>
+        </div>
+        <p class="muted small" id="profileNote"></p>
+      </div>
+      <div class="card">
+        <h2>Halo light</h2>
+        <div class="swatches" id="swatches">
+          <button data-c="#ff3b30" aria-label="Red"></button><button data-c="#ffcc00" aria-label="Amber"></button>
+          <button data-c="#34c759" aria-label="Green"></button><button data-c="#0a84ff" aria-label="Blue"></button>
+          <button data-c="#bf5af2" aria-label="Violet"></button><button data-c="#ffffff" aria-label="White"></button>
+          <label class="custom" aria-label="Custom colour"><input type="color" id="haloPick" value="#ff9f0a"></label>
+        </div>
+        <p class="muted small">Lights the ring's three side LEDs for 3 s.</p>
+      </div>
+      <div class="card">
+        <h2>Ring</h2>
+        <dl class="kv" id="ringInfo"></dl>
+      </div>
+    </div>
+
+    <div class="card day">
+      <div class="day-head">
+        <h2>Last 24 hours</h2>
+        <button id="btnSync" class="primary">Sync</button>
+      </div>
+      <p class="muted small" id="syncState">Sync downloads the minute records stored on the ring, checks them, then frees the ring's memory.</p>
+      <div class="tiles" id="tiles" hidden></div>
+      <div class="day-chart" id="dayWrap" hidden>
+        <div class="chart-title">Heart rate by minute <span class="legend"><i class="sw sleep"></i>asleep</span></div>
+        <canvas id="dayChart" height="220" role="img" aria-label="Heart rate over the last 24 hours"></canvas>
+        <div class="tip" id="dayTip" hidden></div>
+        <details><summary>Table view</summary><div class="table-wrap"><table id="dayTable"></table></div></details>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="muted small">Protocol v1. Wellness use only, not a medical device. <span id="dropped"></span></footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

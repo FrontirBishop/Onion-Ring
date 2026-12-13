@@ -1,0 +1,122 @@
+[
+ {
+  "size": 7,
+  "part": "0402 cap",
+  "edge_gap_mm": 0.05,
+  "solder_peeq95_pct": 0.0,
+  "solder_peeq_peak_pct": 1.6587919999999998,
+  "solder_mises": 35.005800111565804,
+  "cu_strain_pct": 7.328489,
+  "ok": true
+ },
+ {
+  "size": 7,
+  "part": "0402 cap",
+  "edge_gap_mm": 0.15,
+  "solder_peeq95_pct": 0.004222568849999933,
+  "solder_peeq_peak_pct": 1.774794,
+  "solder_mises": 35.00621281057407,
+  "cu_strain_pct": 7.318726000000001,
+  "ok": true
+ },
+ {
+  "size": 7,
+  "part": "0402 cap",
+  "edge_gap_mm": 0.3,
+  "solder_peeq95_pct": 0.006798855949999976,
+  "solder_peeq_peak_pct": 1.867769,
+  "solder_mises": 35.00653178153757,
+  "cu_strain_pct": 7.312069,
+  "ok": true
+ },
+ {
+  "size": 7,
+  "part": "0402 cap",
+  "edge_gap_mm": 0.5,
+  "solder_peeq95_pct": 0.00849372969999999,
+  "solder_peeq_peak_pct": 1.9469,
+  "solder_mises": 35.00680725947455,
+  "cu_strain_pct": 7.3118050000000006,
+  "ok": true
+ },
+ {
+  "size": 7,
+  "part": "nRF54 CSP 3.14 mm",
+  "edge_gap_mm": 0.05,
+  "solder_peeq95_pct": 0.591842920000002,
+  "solder_peeq_peak_pct": 3.4553559999999996,
+  "solder_mises": 35.012099187989286,
+  "cu_strain_pct": 7.710926999999999,
+  "ok": false
+ },
+ {
+  "size": 7,
+  "part": "nRF54 CSP 3.14 mm",
+  "edge_gap_mm": 0.15,
+  "solder_peeq95_pct": 0.782972400000002,
+  "solder_peeq_peak_pct": 3.48643,
+  "solder_mises": 35.0121946220499,
+  "cu_strain_pct": 7.666954,
+  "ok": false
+ },
+ {
+  "size": 7,
+  "part": "nRF54 CSP 3.14 mm",
+  "edge_gap_mm": 0.3,
+  "solder_peeq95_pct": 0.7913672800000003,
+  "solder_peeq_peak_pct": 3.405243,
+  "solder_mises": 35.01192271486101,
+  "cu_strain_pct": 7.6313759999999995,
+  "ok": false
+ },
+ {
+  "size": 7,
+  "part": "nRF54 CSP 3.14 mm",
+  "edge_gap_mm": 0.5,
+  "solder_peeq95_pct": 0.8083832800000005,
+  "solder_peeq_peak_pct": 3.435429,
+  "solder_mises": 35.012019106658215,
+  "cu_strain_pct": 7.664137,
+  "ok": false
+ },
+ {
+  "size": 7,
+  "part": "SFH 2704 photodiode",
+  "edge_gap_mm": 0.05,
+  "solder_peeq95_pct": 0.0,
+  "solder_peeq_peak_pct": 0.9933838,
+  "solder_mises": 35.00347555618584,
+  "cu_strain_pct": 7.524015,
+  "ok": true
+ },
+ {
+  "size": 7,
+  "part": "SFH 2704 photodiode",
+  "edge_gap_mm": 0.15,
+  "solder_peeq95_pct": 0.0,
+  "solder_peeq_peak_pct": 0.9881666000000001,
+  "solder_mises": 35.00345700327183,
+  "cu_strain_pct": 7.4951229999999995,
+  "ok": true
+ },
+ {
+  "size": 7,
+  "part": "SFH 2704 photodiode",
+  "edge_gap_mm": 0.3,
+  "solder_peeq95_pct": 0.0,
+  "solder_peeq_peak_pct": 0.9711739,
+  "solder_mises": 35.00339670607126,
+  "cu_strain_pct": 7.481588,
+  "ok": true
+ },
+ {
+  "size": 7,
+  "part": "SFH 2704 photodiode",
+  "edge_gap_mm": 0.5,
+  "solder_peeq95_pct": 0.0,
+  "solder_peeq_peak_pct": 0.9438715,
+  "solder_mises": 35.0033087201753,
+  "cu_strain_pct": 7.466544999999999,
+  "ok": true
+ }
+]

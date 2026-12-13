@@ -1,0 +1,18 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+E1,Inner electrode (ECG+),Electrode_1500x1500_E1,40.000000,-3.500000,0.000000,bottom
+E3,Inner electrode (ECG ref),Electrode_1500x1500_E3,52.000000,-3.500000,0.000000,bottom
+J50,Dock +5 V pad,PogoPad,28.450000,-6.100000,0.000000,bottom
+J51,Dock GND pad,PogoPad,29.850000,-6.100000,0.000000,bottom
+TP1,SWDIO,TestPad,0.900000,-3.900000,0.000000,bottom
+TP2,SWDCLK,TestPad,0.900000,-4.700000,0.000000,bottom
+TP3,nRESET,TestPad,3.100000,-4.700000,0.000000,bottom
+TP4,UART_TX,TestPad,3.100000,-5.500000,0.000000,bottom
+TP5,UART_RX,TestPad,3.100000,-6.300000,0.000000,bottom
+AE1,"Titanium shell, IFA radiator over the flex ground band",Antenna,1.200000,-0.900000,0.000000,top
+BT1,GRP1607030 27mAh 4.35V,Battery,29.100000,-3.500000,0.000000,top
+E2,Outer electrode (ECG-) = titanium shell contact,Electrode_1500x1500_E2,2.400000,-6.100000,0.000000,top
+L11,"Flex NFC coil, 2 turns + 0.1 mm ferrite",Coil,25.150000,-4.750000,0.000000,top
+M1,C0620BLDCL27 6x2.0 mm,Motor,61.000000,-3.500000,0.000000,top
+TP6,V1V8,TestPad,3.700000,-5.199999,0.000000,top
+TP7,GND,TestPad,3.700000,-5.999999,0.000000,top
+TP50,SHPHLD,TestPad,11.400000,-6.200000,0.000000,top

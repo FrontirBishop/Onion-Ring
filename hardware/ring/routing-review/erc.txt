@@ -1,0 +1,13 @@
+ERC report (2026-12-12T09:49:34+0000, Encoding UTF8)
+
+***** Sheet /
+
+***** Sheet /power/
+
+***** Sheet /soc/
+
+***** Sheet /sensors/
+
+***** Sheet /io/
+
+ ** ERC messages: 0  Errors 0  Warnings 0

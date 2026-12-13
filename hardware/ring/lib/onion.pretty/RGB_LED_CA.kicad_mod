@@ -1,0 +1,98 @@
+(footprint "RGB_LED_CA"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "D53"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "717d93ee-e88e-4dba-83e8-9564f3008416")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "APGF1012GBRC-07"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a00e2482-3b5e-4f97-adc6-99ebed5ff2c0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16554fb4-362f-4767-9d65-402dfabfdb87")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "706ba138-6275-4784-8499-2086ab41bc9b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -0.575 -0.575)
+		(end 0.575 0.575)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5d81b858-bc55-477a-858a-bec238c0ef93")
+	)
+	(pad "1" smd roundrect
+		(at -0.325 -0.325)
+		(size 0.4 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "2b152aac-b0d4-40ac-93f7-3e7b0b98f255")
+	)
+	(pad "2" smd roundrect
+		(at -0.325 0.325)
+		(size 0.4 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "e2efe2b1-b16e-469e-b6ce-af8a93ec6a07")
+	)
+	(pad "3" smd roundrect
+		(at 0.325 0.325)
+		(size 0.4 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "452f60db-4248-4263-b78b-e520a178122a")
+	)
+	(pad "4" smd roundrect
+		(at 0.325 -0.325)
+		(size 0.4 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "160c45e4-cf2c-44e1-8af3-f3f198d6add4")
+	)
+	(embedded_fonts no)
+)

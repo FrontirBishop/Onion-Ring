@@ -1,0 +1,16 @@
+{
+ "cpi": 1.3,
+ "f_cpu_hz": 128000000.0,
+ "largest_stack_frame_bytes": 848,
+ "largest_stack_frame_fn": "band_power.constprop",
+ "still": {
+  "instr_per_sample": 331,
+  "instr_per_estimate": 556235,
+  "cpu_duty": 0.0029069417450519122
+ },
+ "moving": {
+  "instr_per_sample": 331,
+  "instr_per_estimate": 2016344,
+  "cpu_duty": 0.010321558656816618
+ }
+}

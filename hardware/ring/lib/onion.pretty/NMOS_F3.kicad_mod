@@ -1,0 +1,91 @@
+(footprint "NMOS_F3"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TI FemtoFET F3 LGA 0.73 x 0.64 mm, land pattern per SLPS593A section 7.2 (drawing 4222304/B)")
+	(property "Reference" "Q12"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "2157972d-1f7a-453e-82e7-afc38b6cf840")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CSD13380F3"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d49381c8-14b9-4bf7-9239-6c0a228428ce")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c70743d-47e3-4907-bc60-6acd531ed575")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9ec859e8-6e72-4897-becd-b82ac8453d17")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -0.4 -0.35)
+		(end 0.4 0.35)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d522753d-a40a-4fb5-b050-f676691374ba")
+	)
+	(pad "1" smd roundrect
+		(at -0.175 -0.175)
+		(size 0.25 0.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "4f8387dd-38a5-4605-b307-03d90f3843f6")
+	)
+	(pad "2" smd roundrect
+		(at -0.175 0.175)
+		(size 0.25 0.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "b920b4de-8c24-406d-a4c2-21a63be931cf")
+	)
+	(pad "3" smd roundrect
+		(at 0.225 0)
+		(size 0.15 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(thermal_bridge_angle 45)
+		(uuid "1449ba3e-76f7-4c1c-b54e-b9df8423c64a")
+	)
+	(embedded_fonts no)
+)

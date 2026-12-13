@@ -1,0 +1,4 @@
+case free space, short at 40 deg
+S11 at 2.44 GHz -0.6 dB; best -2.1 dB at 2.525 GHz
+Zin at 2.44 GHz 168.8 +443.0j ohm
+radiation efficiency -0.6 dB (87.7%); total as fed -9.2 dB

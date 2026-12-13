@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "onion") (type "KiCad") (uri "${KIPRJMOD}/lib/onion.pretty") (options "") (descr "Onion Ring E2 local lands")))

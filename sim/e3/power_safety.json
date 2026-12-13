@@ -1,0 +1,502 @@
+{
+ "assumptions": {
+  "cell_mAh": 27.0,
+  "cell_r_new": [
+   0.8,
+   1.5
+  ],
+  "cell_r_aged": [
+   2.0,
+   4.0
+  ],
+  "cold_factor_0C": 2.5,
+  "cell_note": "GRP1607030 27 mAh 4.35 V; internal resistance, pulse and charge limits not vendor confirmed",
+  "motor_run_mA": 80.0,
+  "motor_start_mA": 150.0,
+  "motor_start_ms": 190.0,
+  "motor_vmin_run": 2.7,
+  "motor_vstart": 2.5,
+  "motor_note": "INEED C0620BLDCL27 specification maxima; typical values not published",
+  "ldo_vout": [
+   2.958,
+   3.042
+  ],
+  "ldo_dropout_ohm": [
+   0.45,
+   0.87
+  ],
+  "ldo_ilim_mA": [
+   360,
+   700
+  ],
+  "ldo_short_mA": 170,
+  "ldo_note": "TI TLV73330P: +-1.4 % over temperature, dropout 260 mV max / 135 mV typ at 300 mA",
+  "feed_ohm": 0.132,
+  "feed_note": "pi_check: 19.8 mV at 150 mA from U14 to the motor pad",
+  "vbat_path_ohm": 0.048,
+  "vbat_note": "pi_check: 12.0 mV at 250 mA from the tab to U14 and PMIC",
+  "pmic_pof_V": 2.8,
+  "pmic_vsys_dc_max_mA": 100.0,
+  "pmic_ibatlim_typ_mA": 210.0,
+  "system_mA": {
+   "radio": 8.0,
+   "soc": 5.0,
+   "halo": 45.0,
+   "led_pulse": 60.0
+  },
+  "rth_air_K_per_W": 60.0,
+  "rth_finger_K_per_W": [
+   12.0,
+   25.0
+  ],
+  "rth_note": "whole-ring average from sim/thermal/ring_thermal.py (114 mW -> +6.9 K in still air); finger value is an estimate from the same model's inner-face coefficient; a local fault is hotter"
+ },
+ "protector": {
+  "trip_min_mA": 170.332575845336,
+  "trip_p01_mA": 187.31524904304987,
+  "trip_median_mA": 276.2553464812792,
+  "trip_max_mA": 451.9685923517637,
+  "delay_ms": [
+   6.4,
+   9.6
+  ],
+  "loads": [
+   {
+    "load": "idle + radio",
+    "mA": 13.0,
+    "margin_to_min_mA": 157.332575845336,
+    "share_of_units_that_trip": 0.0
+   },
+   {
+    "load": "motor run 80 mA + radio (LEDs held off)",
+    "mA": 93.0,
+    "margin_to_min_mA": 77.33257584533601,
+    "share_of_units_that_trip": 0.0
+   },
+   {
+    "load": "motor start 150 mA + radio (LEDs held off)",
+    "mA": 163.0,
+    "margin_to_min_mA": 7.3325758453360095,
+    "share_of_units_that_trip": 0.0
+   },
+   {
+    "load": "motor start 150 mA + radio + halo (no interlock)",
+    "mA": 208.0,
+    "margin_to_min_mA": -37.66742415466399,
+    "share_of_units_that_trip": 0.0189775
+   },
+   {
+    "load": "motor start 120 mA (assumed typical) + radio",
+    "mA": 133.0,
+    "margin_to_min_mA": 37.33257584533601,
+    "share_of_units_that_trip": 0.0
+   },
+   {
+    "load": "PMIC at its 100 mA VSYS maximum, no motor",
+    "mA": 100.0,
+    "margin_to_min_mA": 70.33257584533601,
+    "share_of_units_that_trip": 0.0
+   }
+  ]
+ },
+ "motor_start": [
+  {
+   "cell": "new",
+   "temp": "25 C",
+   "soc": 100,
+   "ocv": 4.33,
+   "vcell_min": 3.9789422991263503,
+   "vmotor_min": 2.938207613304039,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "new",
+   "temp": "25 C",
+   "soc": 50,
+   "ocv": 3.86,
+   "vcell_min": 3.5078650529756246,
+   "vmotor_min": 2.9382024954893833,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "new",
+   "temp": "25 C",
+   "soc": 20,
+   "ocv": 3.72,
+   "vcell_min": 3.370254527501267,
+   "vmotor_min": 2.938206287526785,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "new",
+   "temp": "25 C",
+   "soc": 10,
+   "ocv": 3.62,
+   "vcell_min": 3.270470834507005,
+   "vmotor_min": 2.9382113889952306,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "new",
+   "temp": "25 C",
+   "soc": 5,
+   "ocv": 3.45,
+   "vcell_min": 3.0975397978269137,
+   "vmotor_min": 2.9382057009041134,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "new",
+   "temp": "0 C",
+   "soc": 100,
+   "ocv": 4.33,
+   "vcell_min": 3.615986226785041,
+   "vmotor_min": 2.9382018208315017,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "new",
+   "temp": "0 C",
+   "soc": 50,
+   "ocv": 3.86,
+   "vcell_min": 3.1461760660481097,
+   "vmotor_min": 2.9382009202114947,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "new",
+   "temp": "0 C",
+   "soc": 20,
+   "ocv": 3.72,
+   "vcell_min": 3.0021243163390765,
+   "vmotor_min": 2.8576896345492893,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "new",
+   "temp": "0 C",
+   "soc": 10,
+   "ocv": 3.62,
+   "vcell_min": 2.903289040617148,
+   "vmotor_min": 2.762323117809338,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "new",
+   "temp": "0 C",
+   "soc": 5,
+   "ocv": 3.45,
+   "vcell_min": 2.7320036564443058,
+   "vmotor_min": 2.592612832266443,
+   "motor_ok": false,
+   "starts": true,
+   "pmic_ok": false
+  },
+  {
+   "cell": "aged",
+   "temp": "25 C",
+   "soc": 100,
+   "ocv": 4.33,
+   "vcell_min": 3.5710628325926885,
+   "vmotor_min": 2.9382072864699094,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "aged",
+   "temp": "25 C",
+   "soc": 50,
+   "ocv": 3.86,
+   "vcell_min": 3.105827395360761,
+   "vmotor_min": 2.9382009466613104,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "aged",
+   "temp": "25 C",
+   "soc": 20,
+   "ocv": 3.72,
+   "vcell_min": 2.9625049530625613,
+   "vmotor_min": 2.821676810865909,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": true
+  },
+  {
+   "cell": "aged",
+   "temp": "25 C",
+   "soc": 10,
+   "ocv": 3.62,
+   "vcell_min": 2.867385734151131,
+   "vmotor_min": 2.7245058321727313,
+   "motor_ok": true,
+   "starts": true,
+   "pmic_ok": false
+  },
+  {
+   "cell": "aged",
+   "temp": "25 C",
+   "soc": 5,
+   "ocv": 3.45,
+   "vcell_min": 2.6917819978565425,
+   "vmotor_min": 2.552781571787396,
+   "motor_ok": false,
+   "starts": true,
+   "pmic_ok": false
+  },
+  {
+   "cell": "aged",
+   "temp": "0 C",
+   "soc": 100,
+   "ocv": 4.33,
+   "vcell_min": 2.5958682654467236,
+   "vmotor_min": 2.457219854386382,
+   "motor_ok": false,
+   "starts": false,
+   "pmic_ok": false
+  },
+  {
+   "cell": "aged",
+   "temp": "0 C",
+   "soc": 50,
+   "ocv": 3.86,
+   "vcell_min": 2.125403707843138,
+   "vmotor_min": 1.989607688544385,
+   "motor_ok": false,
+   "starts": false,
+   "pmic_ok": false
+  },
+  {
+   "cell": "aged",
+   "temp": "0 C",
+   "soc": 20,
+   "ocv": 3.72,
+   "vcell_min": 1.9798674869441586,
+   "vmotor_min": 1.8445128669067037,
+   "motor_ok": false,
+   "starts": false,
+   "pmic_ok": false
+  },
+  {
+   "cell": "aged",
+   "temp": "0 C",
+   "soc": 10,
+   "ocv": 3.62,
+   "vcell_min": 1.8916458810352943,
+   "vmotor_min": 1.752900713445807,
+   "motor_ok": false,
+   "starts": false,
+   "pmic_ok": false
+  },
+  {
+   "cell": "aged",
+   "temp": "0 C",
+   "soc": 5,
+   "ocv": 3.45,
+   "vcell_min": 1.7178518625309664,
+   "vmotor_min": 1.5791551674107045,
+   "motor_ok": false,
+   "starts": false,
+   "pmic_ok": false
+  }
+ ],
+ "haptic_gate_rested_V": {
+  "new 25 C": 3.26,
+  "new 0 C": 3.62,
+  "aged 25 C": 3.67,
+  "aged 0 C": 4.64
+ },
+ "sub_threshold_faults": [
+  {
+   "r_fault": 2,
+   "share_not_tripping": 0.0,
+   "i_max_mA": 0.0,
+   "p_fault_max_W": 0.0,
+   "minutes_to_empty_at_imax": 0.0,
+   "energy_in_fault_J": 0.0,
+   "dT_air_K": 0.0,
+   "dT_finger_K": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "r_fault": 5,
+   "share_not_tripping": 0.0001375,
+   "i_max_mA": 436.34800429094236,
+   "p_fault_max_W": 0.9519979042434412,
+   "minutes_to_empty_at_imax": 3.712632999507975,
+   "energy_in_fault_J": 197.99953563103549,
+   "dT_air_K": 57.11987425460647,
+   "dT_finger_K": [
+    11.423974850921294,
+    23.79994760608603
+   ]
+  },
+  {
+   "r_fault": 10,
+   "share_not_tripping": 0.2542325,
+   "i_max_mA": 387.0805419165641,
+   "p_fault_max_W": 1.498313459304209,
+   "minutes_to_empty_at_imax": 4.185175498563796,
+   "energy_in_fault_J": 269.9337611211747,
+   "dT_air_K": 89.89880755825253,
+   "dT_finger_K": [
+    17.97976151165051,
+    37.457836482605224
+   ]
+  },
+  {
+   "r_fault": 15,
+   "share_not_tripping": 0.91741,
+   "i_max_mA": 267.95508285763265,
+   "p_fault_max_W": 1.0769988964386117,
+   "minutes_to_empty_at_imax": 6.045789401430101,
+   "energy_in_fault_J": 301.4328207117014,
+   "dT_air_K": 64.61993378631671,
+   "dT_finger_K": [
+    12.92398675726334,
+    26.924972410965292
+   ]
+  },
+  {
+   "r_fault": 22,
+   "share_not_tripping": 0.99999,
+   "i_max_mA": 187.56887196974054,
+   "p_fault_max_W": 0.7740057981040201,
+   "minutes_to_empty_at_imax": 8.63682754493158,
+   "energy_in_fault_J": 318.314444688663,
+   "dT_air_K": 46.440347886241206,
+   "dT_finger_K": [
+    9.288069577248242,
+    19.350144952600505
+   ]
+  },
+  {
+   "r_fault": 33,
+   "share_not_tripping": 1.0,
+   "i_max_mA": 127.09795172617459,
+   "p_fault_max_W": 0.5330783479886371,
+   "minutes_to_empty_at_imax": 12.746074802922074,
+   "energy_in_fault_J": 331.0256909130946,
+   "dT_air_K": 31.984700879318225,
+   "dT_finger_K": [
+    6.396940175863644,
+    13.326958699715927
+   ]
+  },
+  {
+   "r_fault": 47,
+   "share_not_tripping": 1.0,
+   "i_max_mA": 90.12885391819724,
+   "p_fault_max_W": 0.38179088450456367,
+   "minutes_to_empty_at_imax": 17.97426605990513,
+   "energy_in_fault_J": 339.0478411364255,
+   "dT_air_K": 22.90745307027382,
+   "dT_finger_K": [
+    4.581490614054764,
+    9.544772112614092
+   ]
+  },
+  {
+   "r_fault": 100,
+   "share_not_tripping": 1.0,
+   "i_max_mA": 42.9474483471847,
+   "p_fault_max_W": 0.18444833195340976,
+   "minutes_to_empty_at_imax": 37.72051803646199,
+   "energy_in_fault_J": 349.6580216816376,
+   "dT_air_K": 11.066899917204585,
+   "dT_finger_K": [
+    2.213379983440917,
+    4.611208298835244
+   ]
+  },
+  {
+   "r_fault": 220,
+   "share_not_tripping": 1.0,
+   "i_max_mA": 19.65885776818003,
+   "p_fault_max_W": 0.08502355152489713,
+   "minutes_to_empty_at_imax": 82.40560154121181,
+   "energy_in_fault_J": 355.0325146277588,
+   "dT_air_K": 5.101413091493828,
+   "dT_finger_K": [
+    1.0202826182987654,
+    2.1255887881224282
+   ]
+  }
+ ],
+ "sub_threshold_worst": {
+  "r_fault": 10,
+  "share_not_tripping": 0.2542325,
+  "i_max_mA": 387.0805419165641,
+  "p_fault_max_W": 1.498313459304209,
+  "minutes_to_empty_at_imax": 4.185175498563796,
+  "energy_in_fault_J": 269.9337611211747,
+  "dT_air_K": 89.89880755825253,
+  "dT_finger_K": [
+   17.97976151165051,
+   37.457836482605224
+  ]
+ },
+ "charging": {
+  "npm1304": {
+   "range_mA": [
+    4.0,
+    100.0
+   ],
+   "step_mA": 0.5,
+   "chosen_mA": 13.5,
+   "chosen_C": 0.5,
+   "vterm_options": "3.50-3.65 V and 4.00-4.65 V in 50 mV steps",
+   "chosen_vterm": 4.3,
+   "vterm_tol_pct": 0.5,
+   "ntc": "10 k B3380 at the PMIC (TH10)",
+   "jeita_firmware": {
+    "cold_stop_C": 5,
+    "cool_C": 15,
+    "warm_C": 40,
+    "hot_stop_C": 45
+   }
+  },
+  "ptx30w": {
+   "default_ichg_mA": 6.0,
+   "tol_pct": 50,
+   "vterm_default": 4.18,
+   "hot_stop_C": 54,
+   "cold_stop_C": 2,
+   "note": "OEM parameters are one-time programmable; leave the defaults for the first build"
+  },
+  "both_chargers_mA": 22.5,
+  "both_chargers_C": 0.8333333333333334,
+  "protector_charge_overcurrent_mA": [
+   151.2631331987807,
+   333.199546754013
+  ],
+  "ovp_V": [
+   4.375,
+   4.475
+  ],
+  "margin_vterm_to_ovp_mV": 53.50000000000055
+ }
+}

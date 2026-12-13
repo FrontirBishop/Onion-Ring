@@ -1,0 +1,72 @@
+(footprint "TestPad"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "TP1"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "06455b2f-b27e-43b9-a1f7-3fc6afe4cd6a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SWDIO"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "315b3cf8-7b00-4dde-9b9e-35811fa4b27d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "07bc48a2-0924-492b-afc4-e3c057d7aad3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4330491a-e6ea-452d-9ad2-6334d14a2429")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_rect
+		(start -0.3 -0.3)
+		(end 0.3 0.3)
+		(stroke
+			(width 0.02)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "33961480-dc3e-46ff-a39c-3d8cb79fd06c")
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "42198ed5-cf92-48ef-8c58-6b6843fc816c")
+	)
+	(embedded_fonts no)
+)

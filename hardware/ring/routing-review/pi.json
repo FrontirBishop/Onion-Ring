@@ -1,0 +1,498 @@
+{
+ "assumptions": {
+  "rho": 2e-08,
+  "t_outer_um": 20.0,
+  "t_inner_um": 12.0,
+  "dT": 10.0
+ },
+ "results": [
+  {
+   "name": "Cell to PMIC, motor start + system",
+   "net": "VBAT",
+   "limit_mV": 30,
+   "why": "140 mA = motor soft start 110 mA (motor_drive.py) + 30 mA system peak",
+   "ok": true,
+   "worst_mV": 17.18,
+   "drops": [
+    {
+     "pad": "U11.D1",
+     "mA": 70,
+     "mV": 17.18
+    },
+    {
+     "pad": "U11.D2",
+     "mA": 70,
+     "mV": 17.17
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "NFC charger to cell",
+   "net": "VBAT",
+   "limit_mV": 20,
+   "why": "PTX30W charge set to 40 mA (1.5C); drop shifts CV termination",
+   "ok": true,
+   "worst_mV": 3.14,
+   "drops": [
+    {
+     "pad": "BT1.+",
+     "mA": 40,
+     "mV": 3.14
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "PTX30W VDBAT to load switch",
+   "net": "PTX_VDBAT",
+   "limit_mV": 20,
+   "why": "charge current",
+   "ok": true,
+   "worst_mV": 3.9,
+   "drops": [
+    {
+     "pad": "U13.2",
+     "mA": 40,
+     "mV": 3.9
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "Cell negative to protection FET",
+   "net": "CELL_N",
+   "limit_mV": 20,
+   "why": "same 140 mA as the positive side",
+   "ok": true,
+   "worst_mV": 3.83,
+   "drops": [
+    {
+     "pad": "BT1.-",
+     "mA": 140,
+     "mV": 3.83
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "Between protection FETs",
+   "net": "PROT_D",
+   "limit_mV": 20,
+   "why": "same 140 mA",
+   "ok": true,
+   "worst_mV": 0.94,
+   "drops": [
+    {
+     "pad": "Q10.3",
+     "mA": 140,
+     "mV": 0.94
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "VSYS: motor + LED A pulse + halo",
+   "net": "VSYS",
+   "limit_mV": 60,
+   "why": "motor 110 mA, one LED pulse 60 mA (AS7058 LED driver, worst SpO2 setting), halo 3 x 15 mA, buck input 15 mA. Limit: green LED Vf 3.0 V leaves about 0.3 V of driver headroom at VSYS 3.3 V",
+   "ok": true,
+   "worst_mV": 16.3,
+   "drops": [
+    {
+     "pad": "M1.+",
+     "mA": 110,
+     "mV": 16.3
+    },
+    {
+     "pad": "D30.2",
+     "mA": 60,
+     "mV": 10.74
+    },
+    {
+     "pad": "D51.1",
+     "mA": 15,
+     "mV": 1.48
+    },
+    {
+     "pad": "D52.1",
+     "mA": 15,
+     "mV": 1.59
+    },
+    {
+     "pad": "D53.1",
+     "mA": 15,
+     "mV": 1.4
+    },
+    {
+     "pad": "U11.C7",
+     "mA": 15,
+     "mV": 2.12
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "VSYS: LED B pulse",
+   "net": "VSYS",
+   "limit_mV": 60,
+   "why": "as above, other emitter",
+   "ok": true,
+   "worst_mV": 14.43,
+   "drops": [
+    {
+     "pad": "D31.2",
+     "mA": 60,
+     "mV": 5.9
+    },
+    {
+     "pad": "M1.+",
+     "mA": 110,
+     "mV": 14.43
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "V1V8 rail, all loads at peak",
+   "net": "V1V8",
+   "limit_mV": 36,
+   "why": "radio TX + CPU 16 mA, flash program 15 mA, AFE 9 mA, PTX MCU 5 mA. Limit 2 % of 1.8 V",
+   "ok": true,
+   "worst_mV": 2.76,
+   "drops": [
+    {
+     "pad": "U1.A4",
+     "mA": 8,
+     "mV": 2.02
+    },
+    {
+     "pad": "U1.E10",
+     "mA": 8,
+     "mV": 2.76
+    },
+    {
+     "pad": "U2.E6",
+     "mA": 3,
+     "mV": 1.07
+    },
+    {
+     "pad": "U2.E5",
+     "mA": 1,
+     "mV": 1.07
+    },
+    {
+     "pad": "FB1.1",
+     "mA": 5,
+     "mV": 1.07
+    },
+    {
+     "pad": "U3.9",
+     "mA": 1,
+     "mV": 1.03
+    },
+    {
+     "pad": "U5.1",
+     "mA": 1,
+     "mV": 0.29
+    },
+    {
+     "pad": "U6.1",
+     "mA": 1,
+     "mV": 1.05
+    },
+    {
+     "pad": "U7.B2",
+     "mA": 15,
+     "mV": 0.78
+    },
+    {
+     "pad": "U12.B1",
+     "mA": 5,
+     "mV": 0.53
+    },
+    {
+     "pad": "U11.B4",
+     "mA": 1,
+     "mV": 0.35
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "IMU switched rail",
+   "net": "V_IMU",
+   "limit_mV": 18,
+   "why": "BMI323 1 mA",
+   "ok": true,
+   "worst_mV": 0.27,
+   "drops": [
+    {
+     "pad": "U4.8",
+     "mA": 1,
+     "mV": 0.27
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "Dock input",
+   "net": "VBUS_DOCK",
+   "limit_mV": 100,
+   "why": "nPM1304 input limit 100 mA",
+   "ok": true,
+   "worst_mV": 25.43,
+   "drops": [
+    {
+     "pad": "U11.B1",
+     "mA": 50,
+     "mV": 25.43
+    },
+    {
+     "pad": "U11.B2",
+     "mA": 50,
+     "mV": 25.39
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "Buck switch node",
+   "net": "PMIC_SW1",
+   "limit_mV": 20,
+   "why": "buck inductor current, 100 mA peak",
+   "ok": true,
+   "worst_mV": 0.85,
+   "drops": [
+    {
+     "pad": "L10.1",
+     "mA": 100,
+     "mV": 0.85
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "Motor low side",
+   "net": "MOTOR_DRV",
+   "limit_mV": 50,
+   "why": "motor 110 mA",
+   "ok": true,
+   "worst_mV": 44.19,
+   "drops": [
+    {
+     "pad": "M1.-",
+     "mA": 110,
+     "mV": 44.19
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "NFC coil lead A",
+   "net": "COIL_A",
+   "limit_mV": 30,
+   "why": "13.56 MHz coil current about 150 mA rms while charging; lead resistance adds to coil loss",
+   "ok": true,
+   "worst_mV": 13.86,
+   "drops": [
+    {
+     "pad": "L11.1",
+     "mA": 150,
+     "mV": 13.86
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "NFC coil lead B",
+   "net": "COIL_B",
+   "limit_mV": 30,
+   "why": "as A",
+   "ok": true,
+   "worst_mV": 13.35,
+   "drops": [
+    {
+     "pad": "L11.2",
+     "mA": 150,
+     "mV": 13.35
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "GND return",
+   "net": "GND",
+   "limit_mV": 30,
+   "why": "ground bounce at each return pin; negative = current into GND",
+   "ok": true,
+   "worst_mV": 8.74,
+   "drops": [
+    {
+     "pad": "Q50.2",
+     "mA": -110,
+     "mV": 8.74
+    },
+    {
+     "pad": "U2.B5",
+     "mA": -30,
+     "mV": 1.65
+    },
+    {
+     "pad": "U2.B2",
+     "mA": -30,
+     "mV": 2.23
+    },
+    {
+     "pad": "U11.A7",
+     "mA": -15,
+     "mV": 4.72
+    },
+    {
+     "pad": "U11.E7",
+     "mA": -15,
+     "mV": 4.84
+    },
+    {
+     "pad": "U1.A7",
+     "mA": -8,
+     "mV": 5.99
+    },
+    {
+     "pad": "U1.F10",
+     "mA": -8,
+     "mV": 6.02
+    },
+    {
+     "pad": "U7.E3",
+     "mA": -15,
+     "mV": 5.77
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": []
+  },
+  {
+   "name": "LED cathode LEDA_G_K",
+   "net": "LEDA_G_K",
+   "limit_mV": 99.3,
+   "why": "60 mA LED pulse (IR drop at peak); heating at RMS for 100 us pulses at 100 Hz (1 % duty). The driver headroom is shared by the anode (VSYS) and cathode paths: 110 mV in total, so the cathode may use 110 mV minus the VSYS drop to the same LED (at least 50 mV)",
+   "ok": true,
+   "worst_mV": 7.08,
+   "drops": [
+    {
+     "pad": "U2.A6",
+     "mA": 60,
+     "mV": 7.08
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": [],
+   "anode_mV": 10.74
+  },
+  {
+   "name": "LED cathode LEDA_R_K",
+   "net": "LEDA_R_K",
+   "limit_mV": 99.3,
+   "why": "60 mA LED pulse (IR drop at peak); heating at RMS for 100 us pulses at 100 Hz (1 % duty). The driver headroom is shared by the anode (VSYS) and cathode paths: 110 mV in total, so the cathode may use 110 mV minus the VSYS drop to the same LED (at least 50 mV)",
+   "ok": true,
+   "worst_mV": 5.78,
+   "drops": [
+    {
+     "pad": "U2.B6",
+     "mA": 60,
+     "mV": 5.78
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": [],
+   "anode_mV": 10.74
+  },
+  {
+   "name": "LED cathode LEDA_IR_K",
+   "net": "LEDA_IR_K",
+   "limit_mV": 99.3,
+   "why": "60 mA LED pulse (IR drop at peak); heating at RMS for 100 us pulses at 100 Hz (1 % duty). The driver headroom is shared by the anode (VSYS) and cathode paths: 110 mV in total, so the cathode may use 110 mV minus the VSYS drop to the same LED (at least 50 mV)",
+   "ok": true,
+   "worst_mV": 5.09,
+   "drops": [
+    {
+     "pad": "U2.A5",
+     "mA": 60,
+     "mV": 5.09
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": [],
+   "anode_mV": 10.74
+  },
+  {
+   "name": "LED cathode LEDB_G_K",
+   "net": "LEDB_G_K",
+   "limit_mV": 104.1,
+   "why": "60 mA LED pulse (IR drop at peak); heating at RMS for 100 us pulses at 100 Hz (1 % duty). The driver headroom is shared by the anode (VSYS) and cathode paths: 110 mV in total, so the cathode may use 110 mV minus the VSYS drop to the same LED (at least 50 mV)",
+   "ok": true,
+   "worst_mV": 8.84,
+   "drops": [
+    {
+     "pad": "U2.A1",
+     "mA": 60,
+     "mV": 8.84
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": [],
+   "anode_mV": 5.9
+  },
+  {
+   "name": "LED cathode LEDB_R_K",
+   "net": "LEDB_R_K",
+   "limit_mV": 104.1,
+   "why": "60 mA LED pulse (IR drop at peak); heating at RMS for 100 us pulses at 100 Hz (1 % duty). The driver headroom is shared by the anode (VSYS) and cathode paths: 110 mV in total, so the cathode may use 110 mV minus the VSYS drop to the same LED (at least 50 mV)",
+   "ok": true,
+   "worst_mV": 7.52,
+   "drops": [
+    {
+     "pad": "U2.B1",
+     "mA": 60,
+     "mV": 7.52
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": [],
+   "anode_mV": 5.9
+  },
+  {
+   "name": "LED cathode LEDB_IR_K",
+   "net": "LEDB_IR_K",
+   "limit_mV": 104.1,
+   "why": "60 mA LED pulse (IR drop at peak); heating at RMS for 100 us pulses at 100 Hz (1 % duty). The driver headroom is shared by the anode (VSYS) and cathode paths: 110 mV in total, so the cathode may use 110 mV minus the VSYS drop to the same LED (at least 50 mV)",
+   "ok": true,
+   "worst_mV": 7.88,
+   "drops": [
+    {
+     "pad": "U2.A2",
+     "mA": 60,
+     "mV": 7.88
+    }
+   ],
+   "ampacity_fail": 0,
+   "ampacity_examples": [],
+   "anode_mV": 5.9
+  }
+ ]
+}

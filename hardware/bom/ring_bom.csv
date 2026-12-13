@@ -1,0 +1,32 @@
+item,block,part_number,manufacturer,qty,unit_usd_proto,unit_usd_1k,price_basis
+1,SoC,NRF54LM20B-CAAA-R7,Nordic Semiconductor,1,5.38,3.60,DigiKey UK listing converted at 1.30 USD/GBP; 1k interpolated between 500 and 1500 tiers
+2,Sensor front end,AS7058A-BWLM,ams OSRAM,1,3.15,2.83,DigiKey UK listing converted
+3,Emitter green/red/IR,SFH 7016,ams OSRAM,2,1.20,0.69,1k from DigiKey UK converted; prototype estimated
+4,Photodiode,SFH 2704,ams OSRAM,3,0.90,0.50,estimate; DigiKey lists it active
+5,Electrode ESD (D32-D34; 0.15 pF 1 nA bidirectional DSN0603-2),PESD5V0H1BSF,Nexperia,3,0.30,0.08,estimate; datasheet values in sim/faults/spice_faults.py
+6,Accelerometer,LIS2DUX12TR,STMicroelectronics,1,2.50,1.52,1k from DigiKey; prototype estimated
+7,6-axis IMU,BMI323,Bosch Sensortec,1,3.50,2.07,1k from DigiKey UK converted; prototype estimated
+8,Temperature sensor,MAX30208CLB+T,Analog Devices,2,3.50,2.50,1k from DigiKey UK converted; prototype estimated
+9,Coin vibration motor 6 x 2.0 mm,C0620BLDCL27,INEED,1,1.50,0.60,estimate
+10,Motor 3.0 V regulator with input and output capacitors,TLV73330PDQNR + 2 x 1 uF 6.3 V X5R 0201,TI + TBD,1,0.42,0.15,"estimate; rev E3: replaces the CSD17483F4 low-side FET and flyback Schottky. The motor allows 3.8 V at most"
+11,Halo RGB LED 1.0 x 1.0 x 0.25 mm common anode,APGF1012GBRC-07,Kingbright,3,0.40,0.20,"estimate; active, 7 wk lead time; alt Everlight EAST10105RGBA0 (1.0 x 1.0 x 0.3); replaces NRND ROHM SMLP34RGBN1W3"
+12,NFC charging listener,PTX30WCC16D7,Renesas,1,3.00,1.80,estimate; no public price found
+13,"Charging coil L11: 3 turns of 0.15 mm enamelled copper wire, hand-wound on the path of hardware/ring/coil_lane.py (rev E3). The 0.1 mm ferrite sheet of E2 is not fitted: it does not fit the radial stack at size 9 (37 um spare); see docs/rev-e3/coil-dock-mech.md",TBD,TBD,1,0.20,0.05,estimate
+14,Pogo pads (fitted option until the full-wave coil run confirms the PEEC result),custom,custom,2,0.25,0.10,estimate
+15,PMIC,NPM1304-CAAA-R7,Nordic Semiconductor,1,2.85,1.63,DigiKey UK listing converted; volume price is the 500 tier
+16,Cell protection IC and back-to-back FETs,BQ29704DSER + 2 x CSD17483F4,TI,1,1.00,0.40,"estimate; OVP 4.425 V, OCD trips near 260-310 mA"
+17,NTC thermistors (PMIC and PTX30W),NCP03XH103F05RL,Murata,2,0.10,0.03,estimate
+18,Buck inductors,TBD 0603,TBD,2,0.30,0.10,estimate
+19,NOR flash 64 Mbit 12-ball WLCSP,W25Q64JWBYIQ,Winbond,1,1.50,0.80,estimate
+20,Curved Li-Po 27 mAh 4.35 V 1C,GRP1607030,Grepow,1,6.00,2.50,estimate; needs a supplier quote
+21,Crystal 32 MHz,TBD,TBD,1,0.60,0.25,estimate
+22,Crystal 32.768 kHz,TBD,TBD,1,0.60,0.25,estimate
+23,Passives (about 80; includes 9 x 220 R halo ballasts),various,various,1,1.80,0.63,estimate
+24,Rigid-flex PCB 6-layer HDI,custom,fab,1,60.00,8.00,estimate; prototype in a lot of 20 including tooling
+25,SMT assembly and functional test before potting,custom,assembler,1,50.00,6.00,estimate
+26,Shell,resin print (prototype) / titanium CNC with PVD (1k),custom,1,8.00,18.00,estimate
+27,Inner resin potting light guide and electrodes,custom,custom,1,5.00,2.50,estimate
+28,PTX30W startup load switch,SLG59M1558V,Renesas,1,0.45,0.25,estimate
+29,Dock VBUS ESD (D54; VRWM 15 V DSN0603-2),PESD15VV1BSF,Nexperia,1,0.30,0.08,estimate
+30,Thermal cut-off switch at the cell tab (U15; 55 C; 50 and 60 C versions fit the same lands),S-5844A55DB-A4T2U3,ABLIC,1,0.60,0.30,estimate
+31,Thermal cut-off FET (Q12; 12 V 63 mohm 0.73 x 0.64 mm),CSD13380F3,Texas Instruments,1,0.45,0.12,estimate
