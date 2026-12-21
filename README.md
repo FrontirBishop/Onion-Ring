@@ -1,13 +1,16 @@
 # Onion Ring
 
-<!-- Teardown film (36 s, with sound), hosted as a GitHub upload so it plays inline. -->
+<!-- Exploded-view film (15 s, with sound), hosted as a GitHub upload so it plays inline. -->
 
-https://github.com/user-attachments/assets/d81820c4-5b04-4c3e-9e63-bc97ecf3415d
+https://github.com/user-attachments/assets/f9a3a54d-0618-48a6-b02b-789f2d36f902
 
-An open smart ring: heart rate, HRV, SpO2, ECG, skin temperature and motion in an
-8 mm titanium band, with tap and twist control, a halo light and sealed wireless
-charging. This repository holds the complete v2 design: schematic, six-layer
-rigid-flex board, firmware, simulations, mechanical CAD and a web companion app.
+**An open-source smart ring: heart rate, HRV, SpO2, ECG, skin temperature and motion in an 8 mm titanium band (revision E3, simulation-verified).**
+
+⭐ **Star to follow the build**
+
+The ring adds tap and twist control, a halo light and sealed wireless charging.
+This repository holds the complete v2 design: schematic, six-layer rigid-flex
+board, firmware, simulations, mechanical CAD and a web companion app.
 
 > **Status: simulation-verified design, revision E3.** Every subsystem is
 > verified in simulation: full-wave antenna, wireless-charging coil, thermal and
