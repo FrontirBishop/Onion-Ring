@@ -7,7 +7,7 @@ Status: Concept and Decision Record (separate hardware line from Patch v1).
 
 Design an ultra-low-cost, rugged, battery-powered handheld or pocket reader that uses **replaceable disposable test strips** to run basic point-of-care tests and send clear plain-language readbacks to a basic phone (Web Bluetooth, USB-serial, or offline SMS/text summary via a local phone app).
 
-Built specifically for low-resource, low-connectivity communities where a clinic lab is hours away but a basic Android smartphone is common.
+Built specifically for community clinics, hospitals, low-resource/low-connectivity regions, and remote field/military triage where a full lab is far away but a basic Android smartphone is common.
 
 ## Why this must be a separate model from the ring/patch
 
@@ -24,15 +24,18 @@ Instead of Onion Ring's expensive high-density wireless/optical stack, use cheap
 | MCU + BLE | Low-cost nRF52840 / nRF54L15 / ESP32-C3 | Drops NPU cost; plenty of power for signal math, local storage, and BLE |
 | Electrochemical front end | Low-cost potentiostat (e.g., LMP91000 / AD5940 / discrete op-amp) | Reads tiny currents (nA to uA) from enzymatic electrochemical strips |
 | Optical strip reader (optional v2) | Single white/RGB LED + photodiode/color sensor (e.g., AS7341) | Reads lateral-flow rapid test strips (RDTs) objectively instead of squinting in bad light |
+| NFC tag / tap interface | Dynamic NFC tag IC (e.g., ST25DV, ~$0.40 to $0.80) + optional NTAG213 cassette sticker (~$0.05 to $0.10) | Tap-to-pull anonymized results even with a dead battery; auto-loads test type, lot, expiry, and calibration from the strip |
 | Strip connector | Standard replaceable edge-card / audio-jack-style slot | Accepts low-cost disposable strips; easy to clean and replace |
 | Display / indicators | Tiny 1-bit e-ink or OLED + buzzer + pass/fail LEDs | Readable in direct sunlight, works even without a phone paired |
 | Power | AA/AAA rechargeable or 18650 / flat Li-Po + USB-C (5 V) | Easy to charge from a cheap phone charger or small solar panel |
 | Enclosure | Thick, gasket-sealed plastic shell (drop-resistant, wipe-clean) | Survives dust, humidity, heat, and bleach/alcohol wipe-downs |
 
-## Phone readback design (low-tech / low-bandwidth)
+## Phone readback and NGO access design (low-tech / low-bandwidth)
 
 - **Offline first:** firmware runs the test, validates strip insertion/temperature/error codes, stores the result on-device, and displays a simple result code immediately.
-- **Basic Android support:** connects over BLE (or USB OTG cable) to a lightweight offline app (no cloud required).
+- **Tap-to-pull via NFC:** a field worker or NGO team taps any NFC-enabled Android phone to the reader to pull the latest result, quality flag, and anonymized batch count immediately. Zero Bluetooth pairing menus, and passive tag memory remains readable even if the reader battery dies.
+- **Auto-identify cassettes (optional):** a tiny passive NFC sticker on each RDT cassette pre-encodes test type (malaria, dengue, HIV, etc.), lot number, expiry date, and optical threshold profile so the reader picks the right algorithm and rejects expired lots automatically.
+- **Basic Android and fallback support:** connects over BLE, USB OTG cable, or NFC to a lightweight offline app (no cloud required). Keep a QR code or tiny screen fallback for ultra-budget phones without NFC hardware.
 - **SMS / text relay:** encodes anonymized results as a tiny short text string so a community health worker can relay flags or stock counts over basic 2G/SMS when a connection appears.
 - **Plain-language readback:** no raw voltage or confusing numbers by default; show value, reference range, quality check ("good sample" / "repeat test"), and clear next action (e.g., "seek clinic review").
 - **Multi-language & icon UI:** support symbols and simple local-language prompts so low-literacy workflows still work safely.
@@ -62,6 +65,7 @@ Combining simple sensors with the same rugged reader or the Patch v1 node helps 
 2. **Biohazard handling.** Any blood draw (finger-prick lancet + strip) requires single-use sterile lancets, gloves, alcohol swabs, and safe sharps disposal. Never reuse strips or lancets.
 3. **Avoid false reassurance.** Firmware must strictly reject under-filled samples, expired/bad strips, and out-of-range ambient temperatures instead of outputting a guessed number.
 4. **Do not claim medical diagnosis.** Open hardware builds start as research/educational prototypes. Clinical use requires formal accuracy testing against lab references (e.g., ISO 15197 for glucose) and local health authority clearance.
+5. **Anonymized NFC payloads only.** Never store patient names, phone numbers, or personal IDs on a reader NFC tag or cassette sticker. Store only test code, lot number, result flag, quality check, and timestamp so a lost reader or discarded strip cannot expose sensitive health status (especially for HIV or syphilis tests).
 
 ## Suggested build order
 
