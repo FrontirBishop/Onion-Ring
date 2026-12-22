@@ -170,3 +170,42 @@ Evaluating the proposed three-layer architecture against WHO's **REASSURED** fra
 3. **Bench-test Stage B potentiostat safely:** Build `ESP32-C3`/`nRF52` + `LMP91000` (or `Nanostat` reference) driven by precision resistors simulating 1 nA–100 µA strip currents. Validate temperature correction, sample-rejection logic, and offline BLE/USB readback.
 4. **Patch v1 hardware branch:** Strip ring-only parts from `hardware/ring` into `hardware/patch` on a flat 4-layer rigid PCB (~36 × 20 mm) and run KiCad ERC/DRC.
 5. **Stage C wet-lab literature replication (partner lab required):** Do not attempt biological wet-lab work in a home workshop; partner with an accredited academic/community biolab to test the **Vienna BioCenter / WACCBIP lyophilized RT-LAMP** protocol inside a closed, low-wattage aluminum heater prototype.
+
+---
+
+## 9. Post-Adversarial Reconciliation (Grok Bot Review, Verified)
+
+Following Grok Bot's adversarial critique (and independent verification of key claims), the original plan is corrected as follows:
+
+### 9.1 Verified Corrections That Change Our Architecture
+
+1. **Pluslife MiniDock already owns the WHO-recommended Stage C slot (verified):**
+   - In **March 2026**, WHO established the **nPOC-NAAT** diagnostic class for initial TB detection and endorsed **tongue swabs** for patients unable to produce sputum.
+   - The **Pluslife MiniDock MTB Test** served as the first-in-class benchmark (battery-operable, ~30 min turnaround, Stop TB Partnership Global Drug Facility pricing around **$3.60 per test card**).
+   - *Strategic update:* **Do not build a DIY Stage C reader from scratch** to compete head-to-head with a WHO-endorsed, enclosed cartridge system. Only pursue Stage C later with regional academic partners (e.g., WACCBIP) for **open panels Pluslife does not offer**, using **hermetically sealed swab/urine cartridges** (never open origami paper cards for whole blood) and **fluorescence/turbidity readout** rather than weakly buffered pH colorimetry.
+2. **Stage B (`LMP91000` + arbitrary generic strips) is dropped for now:**
+   - Retail glucose/ketone/lactate strips do not share pinouts, enzyme chemistries, mediator voltages, or lot calibration curves.
+   - `LMP91000` is a DC-only amperometric front end with no AC excitation / EIS, so it cannot run **hematocrit correction** (a 20–40% error source on whole capillary blood in high-anemia/malaria regions).
+   - *Strategic update:* If Stage B returns later, pair an EIS-capable AFE (`AD5940`/`AD5941`) with **one ISO 13485 white-label OEM strip supplier** using QR-encoded lot curves.
+3. **Layer 1 `AS7058A` warning (verified):**
+   - `AS7058A-BWLM` (`WLCSP42`, 2.82 × 2.55 mm) carries ams OSRAM's proprietary algorithm designation and **20–30 week** standard factory lead times when stock is depleted.
+   - *Strategic update:* Keep `nRF54 + AS7058` (non-`A` bare AFE `AS7058-BWLT`) strictly for developer/lifestyle **Patch v1**. For any LMIC-focused wearable or clinic unit, shift to **QFN, multi-region-assembleable parts** (`ESP32-C3`/`nRF52832` + `MAX30003` + `MAX30102` + `TMP117`) or reusable fingertip oximeter + IR thermometer kits (avoiding $0.30–$1.00/patient/day disposable ECG electrode costs).
+4. **IP / FTO tighter warning (NEB colorimetric LAMP & hematocrit patents):**
+   - Using non-proprietary enzymes avoids *enzyme* IP, **not** necessarily active **method patents** covering weakly buffered pH-indicator colorimetric LAMP / lyophilized trehalose mixes in US/EU (multiple NEB 2020–2023 method grants and active hematocrit-compensation patents from Bionime and others).
+   - US/EU commercial launch requires formal counsel FTO review (or fluorescence/turbidity designs). Regional LMIC manufacturing operates under different territorial patent laws (e.g., India Patents Act Section 3(i) excludes diagnostic methods).
+5. **Legal & procurement split (solving the Cue/LumiraDx trap):**
+   - Regulators (WHO PQ, FDA 510(k), CE-IVDR) certify a **Legal Manufacturer + ISO 13485 QMS + batch lot-release QC**, never an open schematic.
+   - Keep **Layer 1 (`Patch v1`)** strictly wellness/research (zero IVD claims) in its own commercial/open track. Run **Layer 2 (community diagnostics)** as an open-spec consortium aiming to partner with FIND/Unitaid/Global Fund and a **certified regional OEM** (India, Ghana, Kenya, South Africa) that holds the ISO 13485 dossier.
+6. **Higher-ROI LMIC modalities to add to the radar:**
+   - **OpenFlexure Microscope** (automated sub-$100 3D-printed microscope for malaria smears, TB sputum, and helminths; zero proprietary reagents).
+   - **Paper-based hemoglobin / anemia screening** (high maternal/pediatric impact).
+   - **Smartphone cough acoustics & respiratory rate** (zero hardware BOM, plugs straight into Layer 3 IMCI triage).
+
+### 9.2 Revised 30-Day Decision (Pick One Wedge)
+
+**Cut Stage B and Stage C hardware work for the next 30 days.** Decouple Layer 1 from Layer 2:
+
+- **Path A (Fastest LMIC clinical impact): Stage A end-to-end.**
+  Print the open RDT dark box, lock white-balance/lighting calibration across three sub-$100 Android phones (MediaTek/Unisoc), validate faint-line consistency on 2–3 WHO-PQ strips (malaria, strep, pregnancy), ship offline SQLite -> SMS/2G -> **DHIS2** sync with inspectable WHO IMCI rules, and take working benchmark data to **WACCBIP / Audere / FIND**.
+- **Path B (Fastest hardware/lifestyle traction): Patch v1 wellness wearable.**
+  Switch to bare `AS7058-BWLT` (or QFN `MAX30003` + `MAX30102`) on a flat 4-layer rigid PCB (~36 × 20 mm), zero medical claims, ship open firmware + Web Bluetooth app.
